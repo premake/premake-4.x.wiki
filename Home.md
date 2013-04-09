@@ -4,4 +4,4 @@ Welcome to the Premake wiki. We're still getting this set up here. In the meanti
 
 ## Table of Contents (So Far) ##
 
-* [About This Wiki](AboutThisWiki)
+* [About This Wiki](About This Wiki)
