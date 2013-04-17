@@ -49,7 +49,7 @@ project "MyProject"
 
 * [Custom Build Commands](Custom Build Commands)
 * [Makefile Projects](Makefile Projects)
-* [buildcommands](rebuildcommands)
+* [buildcommands](buildcommands)
 * [buildmessage](buildmessage)
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)
