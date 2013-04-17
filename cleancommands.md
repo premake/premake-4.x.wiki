@@ -1,0 +1,55 @@
+The **cleancommands** function specifies one or more shell commands to be executed to clean a [Makefile project](Makefile Projects).
+
+```
+#!lua
+
+cleancommands { "commands" }
+```
+
+### Parameters ###
+
+*commands* specifies a list of one or more shell commands to be executed. The commands may use tokens.
+
+### Applies To ###
+
+[Makefile projects](Makefile Projects)
+
+### Availability ###
+
+Premake 5.0 or later.
+
+## Examples ##
+
+Use a [Makefile project](Makefile Projects) to execute an external makefile.
+
+```
+#!lua
+
+solution "MySolution"
+   configurations { "Debug", "Release" }
+
+project "MyProject"
+   kind "Makefile"
+
+   buildcommands { 
+      "make %{cfg.buildcfg}"
+   }
+
+   rebuildcommands { 
+      "make %{cfg.buildcfg} rebuild"
+   }
+
+   cleancommands {
+      "make clean %{cfg.buildcfg}"
+   }
+
+```
+
+## See Also ##
+
+* [Custom Build Commands](Custom Build Commands)
+* [Makefile Projects](Makefile Projects)
+* [buildcommands](buildcommands)
+* [buildmessage](buildmessage)
+* [buildoutputs](buildoutputs)
+* [rebuildcommands](rebuildcommands)
