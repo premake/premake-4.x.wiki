@@ -4,6 +4,7 @@ Welcome to the Premake wiki. We're still getting this set up here. In the meanti
 
 ## Learning Premake ##
 
+* [Stable vs. Development](Stable Vs Development)
 * [Custom Build Commands](Custom Build Commands)
 
 ## More Information ##
