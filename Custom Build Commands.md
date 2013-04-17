@@ -1,4 +1,4 @@
-**Custom build commands are a new feature coming in Premake 5.0.** This is a new feature, and still incomplete. Give it a try, and post your feedback to [the Premake forums](http://industriousone.com/forums/premake).
+**Custom build commands are a new feature coming in Premake 5.0,** and is still incomplete. Give it a try, and post your feedback to [the Premake forums](http://industriousone.com/forums/premake).
 
 Custom build commands provide the ability to compile or process new types of files, other than the C/C++ or C# files Premake supports out of the box. You can compile a Cg shader program, or process an image.
 
