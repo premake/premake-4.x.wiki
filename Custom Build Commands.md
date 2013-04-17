@@ -1,4 +1,4 @@
-**Custom build commands are a new feature coming in Premake 5.0.** This is a new feature, and likely incomplete. Give it a try, and post your feedback to [the Premake forums](http://industriousone.com/forums/premake).
+**Custom build commands are a new feature coming in Premake 5.0.** This is a new feature, and still incomplete. Give it a try, and post your feedback to [the Premake forums](http://industriousone.com/forums/premake).
 
 Custom build commands provide the ability to compile or process new types of files, other than the C/C++ or C# files Premake supports out of the box. You can compile a Cg shader program, or process an image.
 
@@ -33,8 +33,10 @@ If the outputs include any object files, they will be automatically added to the
 
 Custom build commands currently have a few shortcomings. Help fixing these issues, or any other gaps, would be most appreciated!
 
-* They don't detect paths in commands, so everything must be specified 
-  relative to the generated project location.
+* There is limited detection of paths in the build commands. Tokens that
+  expand to absolute paths (most of them do, i.e. %{cfg.objdir}) are properly
+  made project relative. Custom tokens, or paths hardcoded inline with the
+  commands, must be specified relative to the generated project location.
 
 * Commands that output C/C++ source files are not fed into the build 
   process yet (but commands that output object files are fed to the 
