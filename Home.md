@@ -7,6 +7,7 @@ Welcome to the Premake wiki. We're still getting this set up here. In the meanti
 * [Stable vs. Development](Stable Vs Development)
 * [Custom Build Commands](Custom Build Commands)
 * [Makefile Projects](Makefile Projects)
+* [Project API Index](Project API)
 
 ## More Information ##
 
