@@ -1,4 +1,4 @@
-*(This page is a work in project; the [official documentation is here][1]).*
+*(This page is a work in progress; the [official documentation is here][1]).*
 
 The simplest Premake command is:
 
