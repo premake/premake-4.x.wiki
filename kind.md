@@ -27,7 +27,7 @@ Makefile projects and per-file custom build commands.
 
 ### Availability ###
 
-The **Makefile** and **None** kinds are only available in Premake 5.0 and later. 
+The **Makefile** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
 
 ## Examples ##
 
