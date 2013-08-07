@@ -5,5 +5,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [buildmessage](buildmessage)
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)
+* [copylocal](copylocal)
+* [flags](flags)
 * [kind](kind)
 * [rebuildcommands](rebuildcommands)
