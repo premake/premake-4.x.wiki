@@ -25,6 +25,7 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | MultiProcessorCompile | Enable Visual Studio to use multiple compiler processes when building. (5.0+) |
 | NativeWChar, NoNativeWChar | Enable or disable support for the **wchar** data type. If no flag is specified, the toolset default will be used. |
 | No64BitChecks     | Disable 64-bit portability warnings.                                |
+| NoBufferSecurityCheck | Turn off stack protection checks. (5.0+)                        |
 | NoCopyLocal       | Prevent referenced assemblies from being copied to the target directory (5.0+; C#) |
 | NoEditAndContinue | Disable support for Visual Studio's Edit-and-Continue feature.      |
 | NoExceptions      | Disable C++ exception support.                                      |
