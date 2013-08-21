@@ -9,6 +9,7 @@ Welcome to the Premake wiki. We're still getting this set up here. In the meanti
 ## Learning Premake ##
 
 * [Stable vs. Development](Stable Vs Development)
+* [Using Precompiled Headers](Using Precompiled Headers)
 * [Custom Build Commands](Custom Build Commands)
 * [Makefile Projects](Makefile Projects)
 * [Project API Index](Project API)
