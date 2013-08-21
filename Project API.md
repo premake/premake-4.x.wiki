@@ -8,4 +8,6 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [copylocal](copylocal)
 * [flags](flags)
 * [kind](kind)
+* [pchheader](pchheader)
+* [pchsource](pchsource)
 * [rebuildcommands](rebuildcommands)
