@@ -35,7 +35,7 @@ Premake 4.0 and up.
 
 * [Using Precompiled Headers][1]
 
-* [pchsource][1]
+* [pchsource][2]
 
 [1]: /premake/premake-stable/wiki/Using%20Precompiled%20Headers
 [2]: /premake/premake-stable/wiki/pchsource
