@@ -1,1 +1,56 @@
-(Coming soon…)
+## Using Precompiled Headers ##
+
+Due to differences between how the different toolsets handle precompiled headers, this subject is far more complex than it needs to be.
+
+Visual Studio requires two pieces of information in order to enable precompiled headers: the *header file* to be precompiled, and a *source file* to trigger and control the compilation. In a default, out-of-the-box Visual Studio generated C++ project, these are called *stdafx.h* and *stdafx.cpp* respectively. You can set these in Premake like so:
+
+    pchheader "stdafx.h"
+	pchsource "stdafx.cpp"
+
+Every other toolset (so far anyway) requires only the header file.
+
+The PCH source file is just a regular old source code file containing a single line: an include statement that pulls in the header to be precompiled:
+
+    #include "stdafx.h"
+
+Nothing special, but you must have this file in order for precompiled headers to work in Visual Studio. You may call this file whatever you want, and put it wherever you want in your source tree. Like any other file, the path to the precompiled header source file should be set relative to the project script, and is automatically made relative to the generated project file. Non-Visual Studio toolsets will ignore the `pchsource` value, so it safe to set it unconditionally.
+
+Setting the header file, on the other hand, get a bit more complicated.
+
+### Setting the Header File ###
+
+When setting the precompiled header file, you don't provide the path to the file as you might expect. Rather, you specify how the include will appear in the source code. Most of the time your header is located at the root level of your project source tree, in the same folder as the project file, and you include it like this:
+
+    #include "stdafx.h"
+
+In this case, your precompiled header should be set to "stdafx.h". Simple enough. In your Premake script, you would set:
+
+	pchheader "stdafx.h"
+
+What if you have source code that is nested in a subfolder, such as `./utils/myhelper.cpp`? Normally, you'd want to modify your include statement in that case to reference the header file that is at the project root, one level above you:
+
+	#include "../stdafx.h"
+
+But Visual Studio will give you an error, claiming that the precompiled header could not be found. It is, all all files of the project, looking for an exact match to the precompiled header string "stdafx.h". If your source code is nested in multiple levels of folders, they must all include the precompiled header using the same string, with the folder containing the header listed in the include file search paths. In Premake-speak, you must do:
+
+	pchheader "stdafx.h"
+	includedirs { "." }  -- assuming the project file will be in this directory
+
+And all of your source code files must include the header as:
+
+    #include "stdafx.h"
+
+If you actually do want to include a path in the include statement, you must match it exactly in your Premake script.
+
+    #include "include/stdafx.h"
+    pchheader "include/stdafx.h"
+
+The important things to remember here are:
+
+* If you want your code to build with precompiled headers in Visual Studio, your `#include` statement must be exactly the same in all source code files.
+
+* When specifying the PCH header in your Premake script, the value provided should match the value in your source code's `#include` statements exactly.
+
+* The value provided to `pchheader` is treated as a *string*, not a *path* and is not made relative to the generated project file. Rather is it passed through as-is.
+
+* If you have multiple folder levels in your source code tree, you must add the folder containing the header to be precompiled to your include file search paths.
