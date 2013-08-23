@@ -65,6 +65,8 @@ If, for whatever reason, you can't follow the Visual Studio convention on your o
     configuration "not vs*"  -- for everything else
         pchheader "includes/std.afx.h"
 
+For reference, here is the [Clang Compiler User's Manual section on precompiled headers](http://clang.llvm.org/docs/UsersManual.html#usersmanual-precompiled-headers).
+
 ### Summary ###
 
 The important things to remember here are:
