@@ -20,6 +20,7 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | FatalWarnings     | Treat warnings as errors.                                           |
 | FloatFast         | Enable floating point optimizations at the expense of accuracy.     |
 | FloatStrict       | Improve floating point consistency at the expense of performance.   |
+| LinkTimeOptimization | Enable link-time optimizations. (5.0+)                           |
 | Managed           | Enable Managed C++ (.NET) features.                                 |
 | MFC               | Enable support for Microsoft Foundation Classes.                    |
 | MultiProcessorCompile | Enable Visual Studio to use multiple compiler processes when building. (5.0+) |
