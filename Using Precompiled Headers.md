@@ -43,6 +43,8 @@ If you actually do want to include a path in the include statement, you must mat
     #include "include/stdafx.h"
     pchheader "include/stdafx.h"
 
+If you need more information, or a more step-by-step explanation, here is [a good article on CodeProject](http://www.codeproject.com/Articles/320056/Projects-in-Visual-Cplusplus-2010-Part-3-Precompil) that covers the process of setting up precompiled headers for Visual Studio.
+
 ### Considerations for Non-Visual Studio Tools ###
 
 Premake does its best to make all of this just work transparently across all of its supported toolsets. For instance, if your header is located in a folder called `includes` and you set up your project like:
