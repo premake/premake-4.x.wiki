@@ -1,6 +1,6 @@
 ## Welcome ##
 
-Welcome to the Premake wiki. We're still getting this set up here. In the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
+Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Guide**. We're still getting this set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
 
 ## Getting Started ##
 
@@ -10,8 +10,6 @@ Welcome to the Premake wiki. We're still getting this set up here. In the meanti
 
 * [Stable vs. Development](Stable Vs Development)
 * [Using Precompiled Headers](Using Precompiled Headers)
-* [Custom Build Commands](Custom Build Commands)
-* [Makefile Projects](Makefile Projects)
 * [Project API Index](Project API)
 
 ## More Information ##
