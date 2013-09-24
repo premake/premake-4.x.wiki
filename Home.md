@@ -8,7 +8,6 @@ Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Gu
 
 ## Learning Premake ##
 
-* [Stable vs. Development](Stable Vs Development)
 * [Using Precompiled Headers](Using Precompiled Headers)
 * [Project API Index](Project API)
 
