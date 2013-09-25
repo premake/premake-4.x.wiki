@@ -15,19 +15,6 @@ kind ("kind")
     does not apply on Linux, but is important on Windows and Mac OS X.
   * **SharedLib**: A shared library or DLL.
   * **StaticLib**: A static library.
-  * **Makefile**: A special configuration type which calls out to one or more external
-    commands. The actual type of binary created is unspecified. See 
-    [Makefile Projects](Makefile Projects) for more information.
-  * **None**: A configuration which is not included in the build. Useful for projects
-    containing only web pages, header files, or support documentation.
-
-### Applies To ###
-
-Makefile projects and per-file custom build commands.
-
-### Availability ###
-
-The **Makefile** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
 
 ## Examples ##
 
@@ -60,7 +47,3 @@ project "MyProject"
    configuration "*DLL"
       kind "SharedLib"
 ```
-
-## See Also ##
-
-* [Makefile Projects](Makefile Projects)
