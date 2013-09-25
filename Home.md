@@ -4,13 +4,16 @@ Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Gu
 
 ## Getting Started ##
 
-* [Using Premake](Using Premake)
+* [Using Premake](Using_Premake)
 
 ## Learning Premake ##
 
-* [Using Precompiled Headers](Using Precompiled Headers)
-* [Project API Index](Project API)
+* [Using Precompiled Headers](Using_Precompiled_Headers)
+
+## API Reference ##
+
+* [Project API](Project_API)
 
 ## More Information ##
 
-* [About This Wiki](About This Wiki)
+* [About This Wiki](About_This_Wiki)
