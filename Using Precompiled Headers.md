@@ -29,7 +29,7 @@ What if you have source code that is nested in a subfolder, such as `./utils/myh
 
 	#include "../stdafx.h"
 
-But Visual Studio will give you an error, claiming that the precompiled header could not be found. It is, all all files of the project, looking for an exact match to the precompiled header string "stdafx.h". If your source code is nested in multiple levels of folders, they must all include the precompiled header using the same string, with the folder containing the header listed in the include file search paths. In Premake-speak, you must do:
+But Visual Studio will give you an error, claiming that the precompiled header could not be found. It is, in all files of the project, looking for an exact match to the precompiled header string "stdafx.h". If your source code is nested in multiple levels of folders, they must all include the precompiled header using the same string, with the folder containing the header listed in the include file search paths. In Premake-speak, you must do:
 
 	pchheader "stdafx.h"
 	includedirs { "." }  -- assuming the project file will be in this directory
