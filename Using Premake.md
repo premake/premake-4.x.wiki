@@ -9,6 +9,7 @@ Premake defines the following list of actions out of the box; projects may also 
 
 | Action     | Description                                                         |
 |------------|---------------------------------------------------------------------|
+| vs2013     | Generate Visual Studio 2013 project files (coming in Premake 4.4)   |
 | vs2012     | Generate Visual Studio 2012 project files (coming in Premake 4.4)   |
 | vs2010     | Generate Visual Studio 2010 project files                           |
 | vs2008     | Generate Visual Studio 2008 project files                           |
