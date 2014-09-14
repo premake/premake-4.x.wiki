@@ -6,6 +6,20 @@ Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Gu
 
 * [Using Premake](Using_Premake)
 
+## User Guide ##
+
+This user guide reflects the current state of the software fairly closely, but may lag in places, or get a little ahead of the official releases in others. When in doubt, feel free to post a question over in the forums. If you spot any problems, or think something is unclear, feel free to leave a comment.
+
+If you would like to view this guide offline, a [printer-friendly version](http://industriousone.com/book/export/html/63) is available.
+
+ * [What Is Premake](What_Is_Premake)
+ * [Building Premake](Building_Premake)
+ * [Premake Quick Start](Premake_Quick_Start)
+ * [Scripting With Premake](Scripting_With_Premake)
+ * [Help!](Help)
+ * [FAQs](FAQs)
+ * [Scripting Reference](Scripting_Reference)
+ * [Extending Premake](Extending_Premake)
 ## Learning Premake ##
 
 * [Using Precompiled Headers](Using_Precompiled_Headers)
