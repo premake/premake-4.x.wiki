@@ -2,7 +2,8 @@
 
 Here are answers to some of the most frequently asked questions about Premake, taken from the forums and the mailing list.
 
- * [How do I control the build order of my projects?]
+ * [How do I control the build order of my projects?](#markdown-header-q.-how-do-i-control-the-build-
+-order-of-my-projects)
  * [How do I build a Universal/64-bit/Xbox binary?]
  * [Is it possible to invoke external tools?]
  * [Why is my Windows program trying to call main() instead of WinMain()?]
