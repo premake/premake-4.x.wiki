@@ -4,10 +4,10 @@ Here are answers to some of the most frequently asked questions about Premake, t
 
  * [How do I control the build order of my projects?](#markdown-header-q-how-do-i-control-the-build
 -order-of-my-projects)
- * [How do I build a Universal/64-bit/Xbox binary?](#markdown-header-q-how-do-i-build-a-universal-64-bit-xbox-binary)
+ * [How do I build a Universal/64-bit/Xbox binary?](#markdown-header-q-how-do-i-build-a-universal64-bitxbox-binary)
  * [Is it possible to invoke external tools?](#markdown-header-q-is-it-possible-to-invoke-external-tools)
  * [Why is my Windows program trying to call main() instead of WinMain()?](#markdown-header-q-why-is-my-windows-program-trying-to-call-main-instead-of-winmain)
- * [How do I get my cool new feature/bug fix included in Premake?](#markdown-header-q-how-do-i-get-my-cool-new-feature-bug-fix-included-in-premake)
+ * [How do I get my cool new feature/bug fix included in Premake?](#markdown-header-q-how-do-i-get-my-cool-new-featurebug-fix-included-in-premake)
 
 ## Q. How do I control the build order of my projects ##
 
