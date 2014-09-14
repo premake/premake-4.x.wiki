@@ -6,5 +6,5 @@ This section is very much a work in progress, which I hope to gradually build up
 
 ---
 
- * The Basics
- * Create A New Action
+ * [The Basics](The_Basics)
+ * [Create A New Action](Create_A_New_Action)
