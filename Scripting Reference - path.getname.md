@@ -1,0 +1,15 @@
+# path.getname #
+
+The **path.getname** function returns the file name and extension, with any directory information removed.
+
+```
+p = path.getname("path")
+```
+
+## Parameters ##
+
+*path* is the file system path to be split.
+
+## Return Value ##
+
+The file name and extension, with no directory information.
