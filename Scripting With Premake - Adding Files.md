@@ -1,6 +1,6 @@
 # Adding Files #
 
-You add files—source code, resources, and so on—to your project using the files function.
+You add files — source code, resources, and so on — to your project using the files function.
 
 ```
 files {
