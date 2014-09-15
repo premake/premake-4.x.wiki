@@ -18,10 +18,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
-implibname
-implibextension
-implibprefix
-implibsuffix
+ * implibname
+ * implibextension
+ * implibprefix
+ * implibsuffix
 
 ## Examples ##
 
