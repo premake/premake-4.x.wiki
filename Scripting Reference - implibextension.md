@@ -16,7 +16,7 @@ Solutions, projects, and configurations.
 
 *ext* is the new file extension, including the leading dot.
 
-See Also
+## See Also ##
 
  * implibname
  * implibdir
