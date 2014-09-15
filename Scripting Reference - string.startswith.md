@@ -1,0 +1,15 @@
+# string.startswith #
+
+The **string.startswith** function returns true if the given string starts with the provided sequence.
+
+```
+string.startswith("haystack", "needle")
+```
+
+## Parameters ##
+
+*haystack* is the string to check. *needle* is the starting sequence to check against.
+
+## Return Value ##
+
+**True** if *haystack* starts with *needle*.
