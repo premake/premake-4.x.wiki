@@ -8,7 +8,7 @@ os.getversion()
 
 Introduced in **Premake 4.4**, this function has not yet been implemented for all platforms. On platforms where this has not been implemented, it will return zero for all version numbers, and the platform name as the description.
 
-Return Value
+## Return Value ##
 
 A table, containing the following key-value pairs:
 
