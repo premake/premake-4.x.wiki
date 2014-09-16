@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.outputof
+
+---
+
 # os.outputof #
 
 The **os.outputof** function runs a shell command and returns the output.
