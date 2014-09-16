@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > uuid
+
+---
+
 # uuid #
 
 The **uuid** function sets the [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID) (UUID) for a project.
