@@ -6,7 +6,7 @@ The **libdirs** function specifies the library search paths.
 libdirs { "paths" }
 ```
 
-Library search directories are not well supported by the .NET tools. Visual Studio will change relative paths to absolute, making it difficult to share the generated project. MonoDevelop and SharpDevelop do not support search directories at all, using only the GAC. In general, it is better to include the full (relative) path to the assembly in links instead. C/C++ projects do not have this limitation.
+Library search directories are not well supported by the .NET tools. Visual Studio will change relative paths to absolute, making it difficult to share the generated project. MonoDevelop and SharpDevelop do not support search directories at all, using only the GAC. In general, it is better to include the full (relative) path to the assembly in [links](Scripting Reference - links) instead. C/C++ projects do not have this limitation.
 
 If a project includes multiple calls to **libdirs** the lists are concatenated, in the order in which they appear in the script.
 
