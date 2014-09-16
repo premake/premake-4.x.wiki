@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > A Sample Script
+
+---
+
 # A Sample Script #
 
 Premake is built on [Lua](http://www.lua.org/about.html), a powerful, fast, light-weight scripting language. Premake scripts are really Lua programs, so anything you can do in Lua can also be done in a Premake script. To this, Premake adds functions for defining solutions, projects, and configurations as well as support for common build configuration tasks. Premake also provides conventions for defining and handling command line options and actions, allowing you to build sophisticated configuration scripts.
