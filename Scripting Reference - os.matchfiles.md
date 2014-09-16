@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.matchfiles
+
+---
+
 # os.matchfiles #
 
 The **os.matchdirs** function performs a wildcard match to locate one or more directories.
