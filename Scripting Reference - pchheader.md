@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > pchheader
+
+---
+
 # pchheader #
 
 The **pchheader** function sets the main header file for precompiled header support.
