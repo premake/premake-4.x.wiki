@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > flags
+
+---
+
 # flags #
 
 The **flags** function specifies build flags to modify the compiling or linking process.
