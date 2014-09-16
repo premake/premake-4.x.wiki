@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > resoptions
+
+---
+
 # resoptions #
 
 The **resoptions** function passes arguments directly to the resource compiler command line without translation.
