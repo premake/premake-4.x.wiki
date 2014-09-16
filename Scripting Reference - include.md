@@ -16,7 +16,7 @@ This allows you to specify each project in its own **premake4.lua** file, and th
 
 ## Parameters ##
 
-*directory* is the path to the included directory, relative to the currently executing script file. The directory must contain a **premake4.lua** file, or an error will occur. If you wish to call a file other than **premake4.lua**, use the **dofile** function instead.
+*directory* is the path to the included directory, relative to the currently executing script file. The directory must contain a **premake4.lua** file, or an error will occur. If you wish to call a file other than **premake4.lua**, use the [dofile](http://www.lua.org/manual/5.1/manual.html#pdf-dofile) function instead.
 
 ## Return Value ##
 
