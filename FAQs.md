@@ -36,7 +36,7 @@ Premake will automatically figure out the library file name and directory and cr
 
 You can also use this method to create a build dependency between non-libraries. For instance, you may want to build an executable to use in the prebuild step for another project. As shown above, just put the project name in the list of links for the dependent project. Premake will recognize it as an executable and create the build dependency, but skip the link dependency.
 
-For more information, see the description of the links function.
+For more information, see the description of the [links](Scripting_Reference_-_links) function.
 
 ## Q. How do I build a Universal/64-bit/Xbox binary? ##
 
@@ -48,15 +48,15 @@ make config=releaseuniv clean
 make config=releaseuniv
 ```
 
-Best practice is to clean before building a new platform. See Platforms for more information. This feature requires Premake 4.1 or later.
+Best practice is to clean before building a new platform. See [Platforms](Scripting_With_Premake_-_Platforms) for more information. This feature requires Premake 4.1 or later.
 
 ## Q. Is it possible to invoke external tools? ##
 
-Yes, using Lua's **os.execute()** function. See the Lua Reference Manual for details.
+Yes, using Lua's **os.execute()** function. See the [Lua Reference Manual](http://www.lua.org/manual/5.1/manual.html#5.8) for details.
 
 ## Q. Why is my Windows program trying to call main() instead of WinMain()? ##
 
-Premake tries hard to make all build tools on all platforms perform as similarly as possible. So, by default, it will configure your Windows applications to call the standard **main()** entry point instead of the Windows-specific **WinMain()**. You can change this behavior by adding the WinMain build flag to your package, like so:
+Premake tries hard to make all build tools on all platforms perform as similarly as possible. So, by default, it will configure your Windows applications to call the standard **main()** entry point instead of the Windows-specific **WinMain()**. You can change this behavior by adding the [WinMain build flag](Scripting_Reference_-_flags) to your package, like so:
 
 ```
 flags { "WinMain" }
@@ -64,6 +64,6 @@ flags { "WinMain" }
 
 ## Q. How do I get my cool new feature/bug fix included in Premake? ##
 
-I love code contributions! The best way is to create a patch (see Subversion's **diff** command) against the Subversion repository, or if that's not possible, the most recent source code release. Post it to the Patch Tracker on SourceForge—I get notified via email, and it provides a good place to discuss and track it.
+I love code contributions! The best way is to create a patch (see Subversion's **diff** command) against the Subversion repository, or if that's not possible, the most recent source code release. Post it to the [Patch Tracker on SourceForge](https://sourceforge.net/tracker2/?group_id=71616&atid=531880) — I get notified via email, and it provides a good place to discuss and track it.
 
 If you can't figure out how to make a patch, get it to me however you can. I will do my best to make sense of it.
