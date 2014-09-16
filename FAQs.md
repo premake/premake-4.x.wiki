@@ -1,3 +1,7 @@
+[Home](Home) > FAQs
+
+---
+
 # FAQs #
 
 Here are answers to some of the most frequently asked questions about Premake, taken from the forums and the mailing list.
