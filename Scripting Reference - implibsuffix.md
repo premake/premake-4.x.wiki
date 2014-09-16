@@ -16,10 +16,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * implibname
- * implibdir
- * implibprefix
- * implibextension
+ * [implibname](Scripting Reference - implibname)
+ * [implibdir](Scripting Reference - implibdir)
+ * [implibextension](Scripting Reference - implibextension)
+ * [implibprefix](Scripting Reference - implibprefix)
 
 ## Examples ##
 
