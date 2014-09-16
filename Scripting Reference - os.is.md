@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.is
+
+---
+
 # os.is #
 
 The **os.is** function checks the current operating system identifier against a particular value.
