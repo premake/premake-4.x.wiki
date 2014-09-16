@@ -6,11 +6,11 @@
 
 *One more disclaimer: I think this page is confusing. If you've got any ideas on how I might explain it better please leave a comment. Thanks!*
 
-In addition to configurations, you can also target multiple hardware platforms, such as a 32-bit build and a 64-bit build. This is also known as cross compiling. These platforms can be quickly switched between from within your IDE, or with a command-line parameter on the generated makefile.
+In addition to [configurations](Scripting_With_Premake_-_Configurations), you can also target multiple hardware platforms, such as a 32-bit build and a 64-bit build. This is also known as [cross compiling](http://en.wikipedia.org/wiki/Cross-compiling). These platforms can be quickly switched between from within your IDE, or with a command-line parameter on the generated makefile.
 
-In addition to 32- and 64-bit builds, Premake also supports Mac OS X universal binaries, the Playstation 3, and the Xbox 360. See the platforms function documentation for a full list of supported platforms.
+In addition to 32- and 64-bit builds, Premake also supports Mac OS X universal binaries, the Playstation 3, and the Xbox 360. See the [platforms](Scripting_Reference_-_platforms) function documentation for a full list of supported platforms.
 
-Unlike configurations, platforms are optional. If you don't need them, just don't call the platforms function at all, in which case the toolset's default behavior will be used.
+Unlike configurations, platforms are optional. If you don't need them, just don't call the [platforms](Scripting_Reference_-_platforms) function at all, in which case the toolset's default behavior will be used.
 
 ## Specifying Platforms ##
 
@@ -58,7 +58,7 @@ platforms { "x32", "x64" }
 
 ## Platform Settings ##
 
-Like any other configuration-specific value, platform-specific settings are set with configuration filters. If no platform is specified to the filter, the subsequent settings will apply to all platforms.
+Like any other configuration-specific value, platform-specific settings are set with [configuration filters](Scripting_With_Premake_-_Configurations). If no platform is specified to the filter, the subsequent settings will apply to all platforms.
 
 ```
 configuration { "debug" }
@@ -72,7 +72,7 @@ configuration { "xbox360" }
    defines "IS_XBOX360_BUILD"  -- this will only get applied when user chooses the Xbox 360 build
 ```
 
-The platform is just another configuration axis, which you can mix and match with any other selectors. See the configuration function for more details.
+The platform is just another configuration axis, which you can mix and match with any other selectors. See the [configuration](Scripting_Reference_-_configuration) function for more details.
 
 ```
 configuration { "Debug", "x64" }
