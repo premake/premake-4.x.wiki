@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > targetdir
+
+---
+
 # targetdir #
 
 The **targetdir** function sets the destination directory for the compiled binary target.
