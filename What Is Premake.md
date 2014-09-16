@@ -8,17 +8,17 @@ Or maybe you just want an easy way to reconfigure your project for different sit
 
 ## Enter Premake ##
 
-Premake is a build configuration tool. Describe your C, C++, or C# software project using a simple, easy to read syntax and let Premake generate the project files for:
+Premake is a build configuration tool. Describe your C, C++, or C# software project using a [simple, easy to read syntax](Scripting_With_Premake_-_A_Sample_Script) and let Premake generate the project files for:
 
- * Microsoft Visual Studio 2002-2010, including the Express editions
- * GNU Make, including Cygwin and MinGW
- * Apple Xcode
- * Code::Blocks
- * CodeLite
- * IC#Code SharpDevelop
- * MonoDevelop
+ * Microsoft Visual Studio 2002-2010, including the [Express editions](http://www.microsoft.com/express)
+ * GNU Make, including [Cygwin](http://www.cygwin.com/) and [MinGW](http://www.mingw.org/)
+ * [Apple Xcode](http://developer.apple.com/tools/xcode/)
+ * [Code::Blocks](http://www.codeblocks.org/)
+ * [CodeLite](http://codelite.org/)
+ * IC#Code [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/)
+ * [MonoDevelop](http://www.monodevelop.com/Main_Page)
 
-Version 4.1 of Premake added experimental support for cross-compiling, targeting:
+Version 4.1 of Premake added [experimental support for cross-compiling](Scripting_With_Premake_-_Platforms), targeting:
 
  * 32- and 64-bit builds
  * Mac OS X 32- and 64-bit universal binaries
@@ -27,6 +27,6 @@ Version 4.1 of Premake added experimental support for cross-compiling, targeting
 
 Premake allows you to manage your project configuration in one place and still support those pesky IDE-addicted Windows coders and/or cranky Linux command-line junkies. It allows you to generate project files for tools that you do not own. It saves the time that would otherwise be spent manually keeping several different toolsets in sync. And it provides an easy upgrade path as new versions of your favorite tools are released.
 
-In addition to these project generation capabilities, Premake also provides a complete Lua scripting environment, enabling the automation of complex configuration tasks, such as setting up new source tree checkouts or creating deployment packages. These scripts will run on any platform, ending batch/shell script duplication.
+In addition to these project generation capabilities, Premake also provides a complete [Lua scripting environment](http://www.lua.org/), enabling the automation of complex configuration tasks, such as setting up new source tree checkouts or creating deployment packages. These scripts will run on any platform, ending batch/shell script duplication.
 
-Premake is a "plain old C" application, distributed as a single executable file. It is small, weighing in at around 200K. It does not require any additional libraries or runtimes to be installed, and should build and run pretty much anywhere. It is currently being tested and used on Windows, Mac OS X, Linux, and other POSIX environments. It uses only a handful of platform dependent routines (directory management, mostly). Adding support for additional toolsets and languages is straightforward. The source code is available under the BSD License. The source code is hosted on BitBucket; file downloads are hosted on SourceForge.
+Premake is a "plain old C" application, distributed as a single executable file. It is small, weighing in at around 200K. It does not require any additional libraries or runtimes to be installed, and should build and run pretty much anywhere. It is currently being tested and used on Windows, Mac OS X, Linux, and other POSIX environments. It uses only a handful of platform dependent routines (directory management, mostly). Adding support for additional toolsets and languages is straightforward. The source code is available under the [BSD License](http://www.opensource.org/licenses/bsd-license.php). The source code is hosted on [BitBucket](https://bitbucket.org/premake); file downloads are hosted on [SourceForge](http://sourceforge.net/projects/premake).
