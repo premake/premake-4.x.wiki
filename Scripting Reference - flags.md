@@ -8,7 +8,7 @@ flags { "flag_list" }
 
 If a project includes multiple calls to **flags** the lists are concatenated, in the order in which they appear in the script.
 
-**Updated information is available on the new Premake wiki**.
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/flags)**.
 
 ## Applies To ##
 
@@ -35,20 +35,20 @@ Solutions, projects, and configurations.
 | NoIncrementalLink | Disable support for Visual Studio's incremental linking feature. |
 | NoImportLib | Prevent the generation of an import library for a Windows DLL. |
 | NoManifest | Prevent the generation of a manifest for Windows executables and shared libraries. |
-| NoMinimalRebuild | Disable Visual Studio's minimal rebuild feature. |
-| NoPCH | Disable precompiled header support. If not specified, the toolset default behavior will be used. Also see pchheader and pchsource. |
+| NoMinimalRebuild | Disable Visual Studio's [minimal rebuild feature](http://msdn.microsoft.com/en-us/library/kfz8ad09(VS.80).aspx). |
+| NoPCH | Disable precompiled header support. If not specified, the toolset default behavior will be used. Also see [pchheader](Scripting Reference - pchheader) and [pchsource](Scripting Reference - pchsource). |
 | NoRTTI | Disable C++ runtime type information. |
 | Optimize | Perform a balanced set of optimizations. |
 | OptimizeSize | Optimize for the smallest file size. |
 | OptimizeSpeed | Optimize for the best performance. |
-| SEH | Enable structured exception handling. |
+| SEH | Enable [structured exception handling](http://www.microsoft.com/msj/0197/exception/exception.aspx). |
 | StaticRuntime | Perform a static link against the standard runtime libraries. |
 | Symbols | Generate debugging information. |
 | Unicode | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | Unsafe | Enable the use of unsafe code in .NET applications. |
 | WinMain | Use **WinMain()** as the program entry point for Windows applications, rather than the default **main()**. |
 
-If the existing flags are not sufficient, you can also pass tool-specific arguments directly to the compiler or linker using buildoptions and linkoptions.
+If the existing flags are not sufficient, you can also pass tool-specific arguments directly to the compiler or linker using [buildoptions](Scripting Reference - buildoptions) and [linkoptions](Scripting Reference - linkoptions).
 
 ## Examples ##
 
