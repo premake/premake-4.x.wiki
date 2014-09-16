@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > postbuildcommands
+
+---
+
 # postbuildcommands #
 
 The **postbuildcommands** function specifies shell commands to run after build is finished.
