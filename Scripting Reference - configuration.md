@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > configuration
+
+---
+
 # configuration #
 
 The **configuration** function limits the subsequent build settings to a particular environment.
