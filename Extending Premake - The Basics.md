@@ -4,7 +4,7 @@
 
 ## Managing script files ##
 
-Before you begin, you should be able to build and run the debug configuration of Premake. This will save you the trouble of embedding the scripts and recompiling with each change, and will greatly speed up development.
+Before you begin, you should be able to [build and run the debug configuration of Premake](Building_Premake). This will save you the trouble of embedding the scripts and recompiling with each change, and will greatly speed up development.
 
 When you have completed your changes and are ready to roll them out, note that you must run **premake4 embed** and recompile in order to see your changes in the release build of Premake. Debug builds load the scripts dynamically at startup and so can skip this step.
 
@@ -38,4 +38,4 @@ I have begun moving all of Premake's internals into the **premake** namespace, b
 
 ## And finally... ##
 
-Finally, post any questions you might have over in the forums and I will be delighted (yes, delighted) to help you out. Your questions will help me improve this documentation and Premake itself and are very much appreciated.
+Finally, [post any questions you might have over in the forums](http://industriousone.com/forums/premake) and I will be delighted (yes, delighted) to help you out. Your questions will help me improve this documentation and Premake itself and are very much appreciated.
