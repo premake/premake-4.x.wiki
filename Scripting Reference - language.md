@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > language
+
+---
+
 # language #
 
 The **language** function sets the programming language used by a project.
