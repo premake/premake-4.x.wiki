@@ -1,6 +1,6 @@
 # os.uuid #
 
-The **os.uuid** function returns a Universally Unique Identifier.
+The **os.uuid** function returns a [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID).
 
 ```
 id = os.uuid()
