@@ -8,7 +8,7 @@ buildaction ("action")
 
 Build actions are currently only supported for .NET projects, and not for C or C++.
 
-**Updated information is available on the new Premake wiki.**
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/buildaction).**
 
 ## Applies To ##
 
