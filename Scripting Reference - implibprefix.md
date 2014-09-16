@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > implibprefix
+
+---
+
 # implibprefix #
 
 The **implibprefix** function specifies the import library file name prefix. Import libraries are generated for Windows DLL projects.
