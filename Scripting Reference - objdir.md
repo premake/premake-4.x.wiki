@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > objdir
+
+---
+
 # objdir #
 
 The **objdir** function sets object and intermediate file directory for a project.
