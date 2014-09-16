@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.chdir
+
+---
+
 # os.chdir #
 
 The **os.chdir** function changes the current working directory.
