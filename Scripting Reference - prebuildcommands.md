@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > prebuildcommands
+
+---
+
 # prebuildcommands #
 
 The **prebuildcommands** function specifies shell commands to run before each build.
