@@ -16,8 +16,8 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
-prebuildcommands
-postbuildcommands
+ * [prebuildcommands](Scripting Reference - prebuildcommands)
+ * [postbuildcommands](Scripting Reference - postbuildcommands)
 
 ## Examples ##
 
