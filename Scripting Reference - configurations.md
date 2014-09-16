@@ -10,7 +10,7 @@ A configuration encapsulates a collection of build settings, allowing the develo
 
 The list of configurations must be specified before any projects are defined, and once a project has been defined the configuration list may no longer be changed.
 
-**Updated information is available on the [new Premake wiki(https://bitbucket.org/premake/premake-dev/wiki/configurations)].**
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-dev/wiki/configurations).**
 
 ## Applies To ##
 
