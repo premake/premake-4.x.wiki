@@ -18,4 +18,4 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
-imageoptions
+[imageoptions](Scripting Reference - imageoptions)
