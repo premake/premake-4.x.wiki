@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.iscfile
+
+---
+
 # path.iscfile #
 
 The **path.iscfile** function returns true if the specified path represents a C source code file, based on its file extension.
