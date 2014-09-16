@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Command Line Arguments
+
+---
+
 # Command Line Arguments #
 
 Premake provides the ability to define and handle new command-line arguments from within your project script using the [newaction](Scripting_Reference_-_newaction) and [newoption](Scripting_Reference_-_newoption) functions.
