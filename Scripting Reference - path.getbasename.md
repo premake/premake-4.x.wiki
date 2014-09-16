@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getbasename
+
+---
+
 # path.getbasename #
 
 The **path.getbasename** function returns the base file portion of a path, with the directory and file extension removed.
