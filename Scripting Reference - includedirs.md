@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > includedirs
+
+---
+
 # includedirs #
 
 The **includedirs** function specifies the include file search paths.
