@@ -16,8 +16,8 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
-[prebuildcommands](Scripting Reference - prebuildcommands)
-[prelinkcommands](Scripting Reference - prelinkcommands)
+ * [prebuildcommands](Scripting Reference - prebuildcommands)
+ * [prelinkcommands](Scripting Reference - prelinkcommands)
 
 ## Examples ##
 
