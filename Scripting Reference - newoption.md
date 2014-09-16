@@ -6,6 +6,8 @@ The **newoption** function registers a new command-line option argument. For mor
 newoption (description)
 ```
 
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-dev/wiki/objdir).**
+
 ## Parameters ##
 
 *description* is a table describing the new option. It may contain the following fields:
