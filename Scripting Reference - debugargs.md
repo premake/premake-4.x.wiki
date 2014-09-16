@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > debugargs
+
+---
+
 # debugargs #
 
 The **debugargs** function specifies a list of arguments to pass to the application when run under the debugger.
