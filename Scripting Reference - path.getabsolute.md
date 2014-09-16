@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getabsolute
+
+---
+
 # path.getabsolute #
 
 The **path.getabsolute** function converts a relative path an absolute path.
