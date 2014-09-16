@@ -1,3 +1,7 @@
+[Home](Home) > Help
+
+---
+
 # Help #
 
 Having trouble? Get help! If you are having trouble using Premake to generate build files for a particular project, your best bet is to contact the manager of the project first. They know their project better than I will, and may have seen the same problem before.
