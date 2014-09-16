@@ -14,7 +14,8 @@ I'm currently moving things in this section from the docs to the wiki:
 
  * Phase 1 (done): Moving content and basic formatting.
  * Phase 2 (done): Adding links (internal / external).
- * Phase 3: Adding navigation ("up" / section links).
+ * Phase 3 (done): Adding navigation ("up" / section links).
+ * Phase 4: Merging with original wiki content.
 
 -- mba105
 
