@@ -1,3 +1,7 @@
+[Home](Home) > Premake Quick Start
+
+---
+
 # Premake Quick Start #
 
 *A quick introduction for people who arrived here directly: [Premake](http://industriousone.com/premake) is a build configuration tool. It reads a description of a software project and generates the files for one of several different toolsets. By using Premake, software developers can save time and support more tools and users.* [Learn More](http://industriousone.com/premake).
