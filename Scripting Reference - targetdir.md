@@ -21,6 +21,7 @@ Solutions, projects, and configurations.
  * [targetname](Scripting Reference - targetname)
  * [targetextension](Scripting Reference - targetextension)
  * [targetprefix](Scripting Reference - targetprefix)
+ * [targetsuffix](Scripting Reference - targetsuffix)
 
 ## Examples ##
 
