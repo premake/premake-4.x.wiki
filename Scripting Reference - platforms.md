@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > platforms
+
+---
+
 # platforms #
 
 Platform support is a new, experimental feature which will be introduced in **Premake 4.1**. The syntax and behavior described here might change as we sort out the details.
