@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > newaction
+
+---
+
 # newaction #
 
 The **newaction** function registers a new command-line action argument. For more information, see [Command Line Arguments](Scripting With Premake - Command Line Arguments).
