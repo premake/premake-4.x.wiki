@@ -18,10 +18,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * implibname
- * implibdir
- * implibextension
- * implibsuffix
+ * [implibname](Scripting Reference - implibname)
+ * [implibdir](Scripting Reference - implibdir)
+ * [implibextension](Scripting Reference - implibextension)
+ * [implibsuffix](Scripting Reference - implibsuffix)
 
 ## Examples ##
 
