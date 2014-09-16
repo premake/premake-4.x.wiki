@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getdirectory
+
+---
+
 # path.getdirectory #
 
 The **path.getdirectory** function returns the directory portion of a path, with any file name removed.
