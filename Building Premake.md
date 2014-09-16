@@ -1,12 +1,12 @@
 # Building Premake #
 
-If you downloaded a prebuilt binary package you can skip this page, which discusses how to build the Premake source code. Jump ahead to Quick Start to begin learning how to use and develop with Premake.
+If you downloaded a prebuilt binary package you can skip this page, which discusses how to build the Premake source code. Jump ahead to [Quick Start](Premake_Quick_Start) to begin learning how to use and develop with Premake.
 
 ## Generating the Project Files ##
 
-If you downloaded one of the official source code release packages, the project files have already been generated for you, and may be found in the **build/** directory. Skip ahead to the next section to learn about the important differences between the build configurations.
+If you downloaded one of the [official source code release packages](http://sourceforge.net/projects/premake/files/), the project files have already been generated for you, and may be found in the **build/** directory. Skip ahead to the next section to learn about the important differences between the build configurations.
 
-Premake's Mercurial repository does not contain any project files. Instead, use an existing copy of Premake to generate the files for your particular toolset and environment.
+Premake's [Mercurial repository](http://bitbucket.org/premake) does not contain any project files. Instead, use an [existing copy of Premake](https://sourceforge.net/project/showfiles.php?group_id=71616) to generate the files for your particular toolset and environment.
 
 Once you have a working Premake installed, embed the scripts by opening a console or terminal to the source code directory and running the command
 
@@ -76,4 +76,4 @@ This command embeds all of the scripts listed in **_manifest.lua** into **src/ho
 
 ## Confused? ##
 
-The inclusion of the Lua scripts throws a wrench in things, and I certainly understand if you have questions. I'll be glad to help you out. Leave a note in the forums (the preferred approach), join the mailing list, or contact me directly. Your questions will help me improve these instructions.
+The inclusion of the Lua scripts throws a wrench in things, and I certainly understand if you have questions. I'll be glad to help you out. Leave a note [in the forums](http://industriousone.com/forums/premake) (the preferred approach), join the mailing list, or [contact me directly](http://industriousone.com/contact). Your questions will help me improve these instructions.
