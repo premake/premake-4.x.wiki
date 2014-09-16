@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getextension
+
+---
+
 # path.getextension #
 
 The **path.getextension** function returns the file extension portion of a path.
