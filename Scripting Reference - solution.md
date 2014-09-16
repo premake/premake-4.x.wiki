@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > solution
+
+---
+
 # solution #
 
 The **solution** function creates a new solution and makes it active.
