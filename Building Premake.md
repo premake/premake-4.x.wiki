@@ -1,3 +1,7 @@
+[Home](Home) > Building Premake
+
+---
+
 # Building Premake #
 
 If you downloaded a prebuilt binary package you can skip this page, which discusses how to build the Premake source code. Jump ahead to [Quick Start](Premake_Quick_Start) to begin learning how to use and develop with Premake.
