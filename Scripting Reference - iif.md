@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > iif
+
+---
+
 # iif #
 
 The **iif** function implements an immediate "if" clause, returning one of two possible values.
