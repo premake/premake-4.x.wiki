@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.stat
+
+---
+
 # os.stat #
 
 The **os.stat** function retrieves information about a file.
