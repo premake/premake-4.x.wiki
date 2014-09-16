@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.mkdir
+
+---
+
 # os.mkdir #
 
 The **os.mkdir** function creates a new directory.
