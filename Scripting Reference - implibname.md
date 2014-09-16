@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > implibname
+
+---
+
 # implibname #
 
 The **implibname** function specifies the import library base file name. Import libraries are generated for Windows DLL projects.
