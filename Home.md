@@ -10,10 +10,10 @@ Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Gu
 
 ### Temporary Notice: ###
 
-I'm currently moving things in this section from the docs to the wiki. I tried cloning the wiki repository, but bitbucket doesn't give you a preview window for editing markdown files in a standard repository, or any way to submit pull requests, so I decided to just edit everything live (it's supposed to be a wiki after all). I hope this is ok.
+I'm currently moving things in this section from the docs to the wiki:
 
  * Phase 1 (done): Moving content and basic formatting.
- * Phase 2: Adding links (internal / external).
+ * Phase 2 (done): Adding links (internal / external).
  * Phase 3: Adding navigation ("up" / section links).
 
 -- mba105
