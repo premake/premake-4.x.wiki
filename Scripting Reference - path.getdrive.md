@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getdrive
+
+---
+
 # path.getdrive #
 
 The **path.getdrive** function returns the drive letter portion of a path, if present.
