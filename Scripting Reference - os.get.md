@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.get
+
+---
+
 # os.get #
 
 The **os.get** function identifies the currently targeted operating system.
