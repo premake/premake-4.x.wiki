@@ -1,6 +1,6 @@
 # excludes #
 
-The **excludes** function removes files, added with the files function, from a project.
+The **excludes** function removes files, added with the [files](Scripting Reference - files) function, from a project.
 
 ```
 excludes { "file_list" }
