@@ -4,7 +4,7 @@ An *action* is what gets triggered when you run Premake; the command **premake4 
 
 I created an example action, available in the source code packages at **src/actions/example**, to help you get started. This example writes out simple "solution" and "project" files, showing how to get out the project information using the Premake APIs. The tutorial below will show you how to use these example files to get started on your own actions.
 
-If you have any questions, ask them over in the forums and I'll try to help you out.
+If you have any questions, ask them [over in the forums](http://industriousone.com/forums/premake) and I'll try to help you out.
 
 ## Setting Up ##
 
@@ -44,4 +44,4 @@ Order matters a little here: **_example.lua** defines the namespace for the acti
 
 I've loaded up the example files, particularly the action description, to help you make sense of them. Rather than repeating all of that here, I'll just let you go browse through the files and start plugging in the code for your own actions.
 
-If you get stuck, if something isn't clear, or you want to see a demonstration of something that isn't covered by the example drop a note in the forums and I'll try to help you out.
+If you get stuck, if something isn't clear, or you want to see a demonstration of something that isn't covered by the example [drop a note in the forums](http://industriousone.com/forums/premake) and I'll try to help you out.
