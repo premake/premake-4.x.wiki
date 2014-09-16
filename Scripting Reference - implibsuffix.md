@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > implibsuffix
+
+---
+
 # implibsuffix #
 
 The **implibsuffix** function specifies a file name suffix for the import library base file name. Import libraries are generated for Windows DLL projects.
