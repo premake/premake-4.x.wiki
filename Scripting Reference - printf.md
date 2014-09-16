@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > printf
+
+---
+
 # printf #
 
 The **printf** performs like its C counterpart, printing a formatted string.
