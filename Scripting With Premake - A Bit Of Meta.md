@@ -12,7 +12,7 @@ You can specify a different file name using the **file** argument, like so:
 premake4 --file=myfilename.lua
 ```
 
-You can define your entire project in one script file if you want, or you can split up the projects into their own files, or any other organization you can dream up. Use the include() function or Lua's **dofile()** to link all the files together.
+You can define your entire project in one script file if you want, or you can split up the projects into their own files, or any other organization you can dream up. Use the [include()](Scripting_Reference_-_include) function or Lua's **dofile()** to link all the files together.
 
 I personally like to use just one file for simple projects, and one-file-per-project for more complex builds.
 
