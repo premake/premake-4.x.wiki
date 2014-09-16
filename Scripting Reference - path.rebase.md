@@ -1,4 +1,8 @@
-## path.rebase ##
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.rebase
+
+---
+
+# path.rebase #
 
 The **path.rebase** function takes a relative path and makes it relative to a different location.
 
