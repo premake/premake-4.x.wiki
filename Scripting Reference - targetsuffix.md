@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > targetsuffix
+
+---
+
 # targetsuffix #
 
 The **targetsuffix** function specifies a file name suffix for the compiled binary target.
