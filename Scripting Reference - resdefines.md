@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > resdefines
+
+---
+
 # resdefines #
 
 The **resdefines** function specifies preprocessor symbols for the resource compiler.
