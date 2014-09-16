@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > project
+
+---
+
 # project #
 
 The **project** function creates a new project and makes it active.
