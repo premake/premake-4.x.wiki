@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.getversion
+
+---
+
 # os.getversion #
 
 Retrieve version information for the host operating system.
