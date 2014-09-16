@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > targetextension
+
+---
+
 # targetextension #
 
 The **targetextension** function specifies the file extension for the compiled binary target.
