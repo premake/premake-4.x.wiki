@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > resincludedirs
+
+---
+
 # resincludedirs #
 
 The **resincludedirs** function specifies the include file search paths for the resource compiler.
