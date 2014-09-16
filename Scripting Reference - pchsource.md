@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > pchsource
+
+---
+
 # pchsource #
 
 The **pchsource** function sets the main source file for precompiled header support. This is only used by Visual Studio.
