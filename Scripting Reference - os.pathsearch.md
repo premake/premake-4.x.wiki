@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.pathsearch
+
+---
+
 # os.pathsearch #
 
 The **os.pathsearch** function searches a collection of paths for a particular file.
