@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.copyfile
+
+---
+
 # os.copyfile #
 
 The **os.copyfile** function copies a file from one location to another.
