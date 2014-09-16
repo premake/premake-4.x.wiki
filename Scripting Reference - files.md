@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > files
+
+---
+
 # files #
 
 The **files** function adds files to a project.
