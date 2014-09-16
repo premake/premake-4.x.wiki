@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Adding Files
+
+---
+
 # Adding Files #
 
 You add files — source code, resources, and so on — to your project using the files function.
