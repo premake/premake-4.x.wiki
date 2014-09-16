@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.isfile
+
+---
+
 # os.isfile #
 
 The **os.isfile** function checks for the existence of file.
