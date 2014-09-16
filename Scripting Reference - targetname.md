@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > targetname
+
+---
+
 # targetname #
 
 The **targetname** function specifies the base file name for the compiled binary target.
