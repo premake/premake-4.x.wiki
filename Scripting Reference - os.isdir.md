@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.isdir
+
+---
+
 # os.isdir #
 
 The **os.isdir** function checks for the existence of directory.
