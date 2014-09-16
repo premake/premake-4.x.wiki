@@ -18,9 +18,9 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * targetname
- * targetextension
- * targetprefix
+ * [targetname](Scripting Reference - targetname)
+ * [targetextension](Scripting Reference - targetextension)
+ * [targetprefix](Scripting Reference - targetprefix)
 
 ## Examples ##
 
