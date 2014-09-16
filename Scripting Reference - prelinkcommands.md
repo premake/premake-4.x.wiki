@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > prelinkcommands
+
+---
+
 # prelinkcommands #
 
 The **prelinkcommands** function specifies shell commands to run after the source files have been compiled, but before the link step.
