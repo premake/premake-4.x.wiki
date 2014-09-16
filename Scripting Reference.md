@@ -13,7 +13,7 @@ You may also want to check out [LuaForge](http://luaforge.net/) for a wide assor
  * [_OPTIONS](Scripting Reference - _OPTIONS)
  * [_PREMAKE_COMMAND](Scripting Reference - _PREMAKE_COMMAND)
  * [_PREMAKE_VERSION](Scripting Reference - _PREMAKE_VERSION)
- * [_SCRIPT](Scripting_Reference - _SCRIPT)
+ * [_SCRIPT](Scripting Reference - _SCRIPT)
  * [_WORKING_DIR](Scripting Reference - _WORKING_DIR)
  * [buildaction](Scripting_Reference_-_buildaction)
  * [buildoptions](Scripting_Reference_-_buildoptions)
