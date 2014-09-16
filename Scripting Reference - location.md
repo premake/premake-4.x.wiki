@@ -27,7 +27,7 @@ solution "MySolution"
   location "../build"
 ```
 
-If you plan to build with multiple tools from the same source tree you might want to split up the project files by toolset. The _ACTION global variable contains the current toolset identifier, as specified on the command line. Note that Lua syntax requires parenthesis around the function parameters in this case.
+If you plan to build with multiple tools from the same source tree you might want to split up the project files by toolset. The [_ACTION](Scripting Reference - _ACTION) global variable contains the current toolset identifier, as specified on the command line. Note that Lua syntax requires parenthesis around the function parameters in this case.
 
 ```
 location ("../build/" .. _ACTION)
