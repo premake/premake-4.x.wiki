@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > links
+
+---
+
 # links #
 
 The **links** function specifies a list of libraries and projects to link against.
