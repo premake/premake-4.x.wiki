@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > configurations
+
+---
+
 # configurations #
 
 The **configurations** function specifies the set of build configurations, such as "Debug" and "Release", for a solution.
