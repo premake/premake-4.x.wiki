@@ -1,4 +1,8 @@
-# A Bit of Meta #
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > A Bit Of Meta
+
+---
+
+# A Bit Of Meta #
 
 Let me start with a bit of general information that you will need to know to begin scripting.
 
