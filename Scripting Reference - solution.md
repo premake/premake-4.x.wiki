@@ -14,7 +14,7 @@ Solutions are the top-level objects in a Premake build script, and are synonymou
 
 ## Return Value ##
 
-The function returns the active solution object; see The Solution Object below for more information on the structure of this object.
+The function returns the active solution object; see [The Solution Object](#markdown-header-the-solution-object) below for more information on the structure of this object.
 
 ## Examples ##
 
