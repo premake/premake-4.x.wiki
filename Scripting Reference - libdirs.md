@@ -1,4 +1,8 @@
-## libdirs ##
+[Home](Home) > [Scripting Reference](Scripting Reference) > libdirs
+
+---
+
+# libdirs #
 
 The **libdirs** function specifies the library search paths.
 
