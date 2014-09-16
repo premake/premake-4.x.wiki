@@ -1,3 +1,7 @@
+[Home](Home) > Scripting Reference
+
+---
+
 # Scripting Reference #
 
 This section describes the functions and variables available to Premake scripts.
