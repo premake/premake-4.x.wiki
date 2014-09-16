@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getname
+
+---
+
 # path.getname #
 
 The **path.getname** function returns the file name and extension, with any directory information removed.
