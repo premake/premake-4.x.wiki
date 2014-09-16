@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Platforms
+
+---
+
 # Platforms #
 
 *Platform support is a new, experimental feature introduced in **Premake 4.1**. This is a potentially large area of development and it may take a few releases to get it just right. The syntax and behavior described here might change along the way.*
