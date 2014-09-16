@@ -1,3 +1,7 @@
+[Home](Home) > Scripting With Premake
+
+---
+
 # Scripting With Premake #
 
 In this section, I'll show you how to create project scripts for Premake.
