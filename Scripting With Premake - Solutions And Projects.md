@@ -1,4 +1,8 @@
-# Solutions and Projects #
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Solutions And Projects
+
+---
+
+# Solutions And Projects #
 
 Starting with Premake 4.0 I am following the Visual Studio naming conventions for build components. For those of you unfamiliar with Visual Studio I will try to provide the synonyms used by other toolsets; if I miss any let me know and I'll add them.
 
