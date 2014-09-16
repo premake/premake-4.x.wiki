@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > implibdir
+
+---
+
 # implibdir #
 
 The **implibdir** function specifies the import library output directory. Import libraries are generated for Windows DLL projects.
