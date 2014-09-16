@@ -8,7 +8,7 @@ pchheader "file"
 
 If no header file is set, the toolset default settings will be used.
 
-**Updated information is available on the new Premake wiki**.
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/pchheader)**.
 
 ## Applies To ##
 
@@ -20,7 +20,7 @@ Projects only.
 
 ## See Also ##
 
-pchsource
+[pchsource](Scripting Reference - pchsource)
 
 ## Examples ##
 
