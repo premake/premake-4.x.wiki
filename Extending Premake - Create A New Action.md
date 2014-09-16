@@ -1,4 +1,8 @@
-# Create a new action #
+[Home](Home) > [Extending Premake](Extending Premake) > Create A New Action
+
+---
+
+# Create A New Action #
 
 An *action* is what gets triggered when you run Premake; the command **premake4 vs2008** triggers the Visual Studio 2008 action, while **premake4 clean** triggers the clean action.
 
