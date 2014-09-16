@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.translate
+
+---
+
 # path.translate #
 
 The **path.translate** function converts the file separators in a path.
