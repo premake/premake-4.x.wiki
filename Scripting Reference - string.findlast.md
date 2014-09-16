@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > string.findlast
+
+---
+
 # string.findlast #
 
 The **string.findlast** function finds the last instance of a pattern within a string.
