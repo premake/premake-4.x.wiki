@@ -1,3 +1,7 @@
+[Home](Home) > [Extending Premake](Extending Premake) > The Basics
+
+---
+
 # The Basics #
 
 **Some things you should know before you digging into the Premake internals, in no particular order:**
