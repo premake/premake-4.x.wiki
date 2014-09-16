@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.join
+
+---
+
 # path.join #
 
 The **path.join** function joins two path portions together into a single path.
