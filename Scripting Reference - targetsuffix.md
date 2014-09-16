@@ -16,10 +16,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * targetname
- * targetdir
- * targetprefix
- * targetextension
+ * [targetname](Scripting Reference - targetname)
+ * [targetdir](Scripting Reference - targetdir)
+ * [targetextension](Scripting Reference - targetextension)
+ * [targetprefix](Scripting Reference - targetprefix)
 
 ## Examples ##
 
