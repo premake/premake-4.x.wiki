@@ -16,10 +16,10 @@ The following table lists the available sources for keywords. Keywords are not c
 
 |   |   |
 |---|---|
-| Configuration names | Any of the configuration names supplied to the configurations function. |
-| Action names | Any action name, such as **vs2005** or **gmake**. See the Quick Start for a complete list. |
-| Operating system names | Any of the operating system identifiers, such as **windows** or **macosx**, as returned by os.get. |
-| Platform names | Any of the platform identifiers, such as **ps3** or **xbox360**. See platforms for a complete list. |
+| Configuration names | Any of the configuration names supplied to the [configurations](Scripting Reference - configurations) function. |
+| Action names | Any action name, such as **vs2005** or **gmake**. See the [Quick Start](Premake Quick Start) for a complete list. |
+| Operating system names | Any of the operating system identifiers, such as **windows** or **macosx**, as returned by [os.get](Scripting Reference - os.get). |
+| Platform names | Any of the platform identifiers, such as **ps3** or **xbox360**. See [platforms](Scripting Reference - platforms) for a complete list. |
 | Command-line options | Any of the available command-line options or the option values, whether built-in or custom to the project. |
 | File names | Although currently very limited, some settings can be applied to specific files. |
 
@@ -27,7 +27,7 @@ In addition to the terms listed above, you may use the * and ** wildcards to mat
 
 ## Return Value ##
 
-The function returns the current configuration object; see The Configuration Block below for more information on the structure of this object.
+The function returns the current configuration object; see [The Configuration Block](#markdown-header-the-configuration-block) below for more information on the structure of this object.
 
 ## Examples ##
 
@@ -52,7 +52,7 @@ configuration "vs*"
   defines { "VISUAL_STUDIO_2005" }
 ```
 
-Although support is currently quite limited (only buildaction works so far), you may also apply settings to a particular file or set of files. This example sets the build action for all PNG image files.
+Although support is currently quite limited (only [buildaction](Scripting Reference - buildaction) works so far), you may also apply settings to a particular file or set of files. This example sets the build action for all PNG image files.
 
 ```
 configuration "*.png"
