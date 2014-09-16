@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > imageoptions
+
+---
+
 # imageoptions #
 
 The **imageoptions** function passes arguments directly to the image tool command line without translation.
