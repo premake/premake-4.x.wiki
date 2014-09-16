@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > table.implode
+
+---
+
 # table.implode #
 
 The **table.implode** function merges an array of items into a single, formatted string.
