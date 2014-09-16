@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > excludes
+
+---
+
 # excludes #
 
 The **excludes** function removes files, added with the [files](Scripting Reference - files) function, from a project.
