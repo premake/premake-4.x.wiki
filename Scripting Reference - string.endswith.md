@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > string.endswith
+
+---
+
 # string.endswith #
 
 The **string.endswith** function returns true if the given string ends with the provided sequence.
