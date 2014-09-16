@@ -2,9 +2,9 @@
 
 This section describes the functions and variables available to Premake scripts.
 
-Premake is built on Lua, so everything in the Lua Reference Manual applies to a Premake script. Premake adds the ability to define solutions, projects, and configurations, as well as functions useful for build configuration tasks.
+Premake is built on Lua, so everything in the [Lua Reference Manual](http://www.lua.org/manual/5.1/) applies to a Premake script. Premake adds the ability to define solutions, projects, and configurations, as well as functions useful for build configuration tasks.
 
-You may also want to check out LuaForge for a wide assortment of Lua add-on modules.
+You may also want to check out [LuaForge](http://luaforge.net/) for a wide assortment of Lua add-on modules.
 
 ---
 
