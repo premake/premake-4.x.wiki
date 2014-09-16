@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > string.explode
+
+---
+
 # string.explode #
 
 The **string.explode** function returns an array of strings, each of which is a substring of s formed by splitting on boundaries formed by pattern.
