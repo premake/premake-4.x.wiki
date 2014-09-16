@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > newoption
+
+---
+
 # newoption #
 
 The **newoption** function registers a new command-line option argument. For more information, see [Command Line Arguments](Scripting With Premake - Command Line Arguments).
