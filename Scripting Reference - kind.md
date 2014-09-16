@@ -6,7 +6,7 @@ The **kind** function sets the kind of binary object being created by the projec
 kind ("kind")
 ```
 
-**Updated information is available on the new Premake wiki**.
+**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/kind)**.
 
 ## Applies To ##
 
