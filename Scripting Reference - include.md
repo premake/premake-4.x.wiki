@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > include
+
+---
+
 # include #
 
 The **include** function looks for a file named **premake4.lua** in a specified directory, and includes it in the current script.
