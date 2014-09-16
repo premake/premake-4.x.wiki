@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.getrelative
+
+---
+
 # path.getrelative #
 
 The **path.getrelative** function computes a relative path from one directory to another.
