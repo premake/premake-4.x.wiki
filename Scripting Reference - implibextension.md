@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > implibextension
+
+---
+
 # implibextension #
 
 The **implibextension** function specifies the import library file extension. Import libraries are generated for Windows DLL projects.
