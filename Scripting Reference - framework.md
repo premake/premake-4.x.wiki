@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > framework
+
+---
+
 # framework #
 
 The **framework** function selects a .NET framework version.
