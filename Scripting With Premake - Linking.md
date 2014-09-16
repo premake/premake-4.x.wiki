@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Linking
+
+---
+
 # Linking #
 
 Linking to external libraries is done with the links function.
