@@ -18,10 +18,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * targetdir
- * targetextension
- * targetprefix
- * targetsuffix
+ * [targetdir](Scripting Reference - targetdir)
+ * [targetextension](Scripting Reference - targetextension)
+ * [targetprefix](Scripting Reference - targetprefix)
+ * [targetsuffix](Scripting Reference - targetsuffix)
 
 ## Examples ##
 
