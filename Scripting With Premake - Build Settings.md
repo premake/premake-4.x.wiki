@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Build Settings
+
+---
+
 # Build Settings #
 
 Premake provides an ever-growing list of build settings that you can tweak; the following table lists some of the most common configuration tasks with a link to the corresponding function. As you can see, the [flags](Scripting_Reference_-_flags) function provides most of the features, and is a good place to start if you aren't sure how to make something go.
