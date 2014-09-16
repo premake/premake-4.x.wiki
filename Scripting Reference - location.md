@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > location
+
+---
+
 # location #
 
 The **location** function sets the destination directory for a generated solution or project file.
