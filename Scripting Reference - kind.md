@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > kind
+
+---
+
 # kind #
 
 The **kind** function sets the kind of binary object being created by the project, such as a console or windowed application, or a shared or static library.
