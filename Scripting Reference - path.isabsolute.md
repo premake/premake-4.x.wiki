@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.isabsolute
+
+---
+
 # path.isabsolute #
 
 The **path.isabsolute** function returns true if the specified path is an absolute path.
