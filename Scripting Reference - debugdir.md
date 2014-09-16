@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > debugdir
+
+---
+
 # debugdir #
 
 The **debugdir** function sets the working directory for the integrated debugger.
