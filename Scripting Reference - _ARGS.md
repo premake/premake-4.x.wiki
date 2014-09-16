@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > _ARGS
+
+---
+
 # _ARGS #
 
 The `_ARGS` global variable stores any arguments to the current action. As an example, if this command line was used to launch Premake...
