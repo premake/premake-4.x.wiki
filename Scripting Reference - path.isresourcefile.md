@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > path.isresourcefile
+
+---
+
 # path.isresourcefile #
 
 The **path.isresourcefile** function returns true if the specified path represents a Windows resource file, based on its file extension.
