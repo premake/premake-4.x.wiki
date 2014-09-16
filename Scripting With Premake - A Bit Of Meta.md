@@ -18,7 +18,7 @@ I personally like to use just one file for simple projects, and one-file-per-pro
 
 ## Project Functions and Arguments ##
 
-You define your software project by calling a sequence of functions, such as solution, project, and defines. These functions set up the project state and take care of error checking and the like.
+You define your software project by calling a sequence of functions, such as [solution](Scripting_Reference_-_solution), [project](Scripting_Reference_-_project), and [defines](Scripting_Reference_-_defines). These functions set up the project state and take care of error checking and the like.
 
 When calling a function with a single string constant for an argument, Lua allows you to drop the parenthesis that would normally appear around the argument list. So these two statements are functionally identical:
 
@@ -59,4 +59,4 @@ language "C++"
 kind 'ConsoleApp'
 ```
 
-For more information on Lua programming, see the Lua website or Programming in Lua. If you get stuck, post a question over in the forums and I will do my best to help you out.
+For more information on Lua programming, see the [Lua website](http://www.lua.org/) or [Programming in Lua](http://www.lua.org/pil/index.html). If you get stuck, [post a question over in the forums](http://industriousone.com/forums/premake/help) and I will do my best to help you out.
