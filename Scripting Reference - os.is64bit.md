@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > os.is64bit
+
+---
+
 # os.is64bit #
 
 The **os.is64bit** function determines if the host is using a 64-bit processor.
