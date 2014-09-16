@@ -1,3 +1,7 @@
+[Home](Home) > [Scripting Reference](Scripting Reference) > table.contains
+
+---
+
 # table.contains #
 
 The **table.contains** function determines if an array contains a particular value.
