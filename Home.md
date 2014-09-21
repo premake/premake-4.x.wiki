@@ -29,11 +29,3 @@ If you would like to view this guide offline, a [printer-friendly version](http:
  * [FAQs](FAQs)
  * [Scripting Reference](Scripting_Reference)
  * [Extending Premake](Extending_Premake)
-
-## API Reference ##
-
-* [Project API](Project_API)
-
-## More Information ##
-
-* [About This Wiki](About_This_Wiki)
