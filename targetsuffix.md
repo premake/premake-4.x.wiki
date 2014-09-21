@@ -20,10 +20,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * [targetname](Scripting Reference - targetname)
- * [targetdir](Scripting Reference - targetdir)
- * [targetextension](Scripting Reference - targetextension)
- * [targetprefix](Scripting Reference - targetprefix)
+ * [targetname](targetname)
+ * [targetdir](targetdir)
+ * [targetextension](targetextension)
+ * [targetprefix](targetprefix)
 
 ## Examples ##
 

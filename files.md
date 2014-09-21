@@ -20,7 +20,7 @@ Files may be set on the solution, project, and configuration level. However, onl
 
 *file_list* specifies one or more file patterns, separated by commas. File paths should be specified relative to the location of the script file. File patterns may contain the * wildcard to match against files in the current directory, or the ** wildcard to perform a recursive match.
 
-If a wildcard matches more files than you would like, you may filter the list using the [excludes](Scripting Reference - excludes) function.
+If a wildcard matches more files than you would like, you may filter the list using the [excludes](excludes) function.
 
 ## Examples ##
 

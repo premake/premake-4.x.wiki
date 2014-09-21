@@ -31,13 +31,13 @@ solution "MySolution"
 
 ## Finding Libraries ##
 
-You can tell Premake where to search for libraries with the [libdirs](Scripting_Reference_-_libdirs) function.
+You can tell Premake where to search for libraries with the [libdirs](libdirs) function.
 
 ```
 libdirs { "libs", "../mylibs" }
 ```
 
-If you need to discover the location of a library, use the [os.findlib](Scripting_Reference_-_os.findlib) function.
+If you need to discover the location of a library, use the [os.findlib](os.findlib) function.
 
 ```
 libdirs { os.findlib("X11") }

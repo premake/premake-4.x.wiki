@@ -10,7 +10,7 @@ A *configuration* is a collection of flags and options to apply to a build, incl
 
 ## Specifying Configurations ##
 
-At the solution level, specify your list of possible configurations by calling the [configurations](Scripting_Reference_-_configurations) function and passing it a list of names.
+At the solution level, specify your list of possible configurations by calling the [configurations](configurations) function and passing it a list of names.
 
 ```
 solution "MySolution"
@@ -27,7 +27,7 @@ Some features of Premake, such as selecting a configuration from the command lin
 
 ## Using Configurations ##
 
-Premake provides a great deal of flexibility when it comes to configuring your build: you can apply settings across an entire solution, a project, or to a targeted combination of configuration and toolset. The [configuration](Scripting_Reference_-_configuration) function is used to apply settings to a particular build environment.
+Premake provides a great deal of flexibility when it comes to configuring your build: you can apply settings across an entire solution, a project, or to a targeted combination of configuration and toolset. The [configuration](configuration) function is used to apply settings to a particular build environment.
 
 For example, you can define a symbol across all configurations of all projects by setting it at the solution level, before any filters are enabled.
 
@@ -38,7 +38,7 @@ solution "MySolution"
   defines { "MY_SYMBOL" }
 ```
 
-Or, using the [configuration](Scripting_Reference_-_configuration) function, you can limit it to a particular configuration.
+Or, using the [configuration](configuration) function, you can limit it to a particular configuration.
 
 ```
 solution "MySolution"
@@ -59,8 +59,8 @@ project "MyProject"
       defines { "DEBUG" }      -- this will only be applied to Debug builds
 ```
 
-When values are supplied at multiple levels, list fields (like [defines](Scripting_Reference_-_defines) above) are concatenated while single-value fields (like [language](Scripting_Reference_-_language)) are overridden. Project values take precedence over solution values, and will appear after the solution values in lists. Values at the same level are evaluated in the order in which they are encountered in the script.
+When values are supplied at multiple levels, list fields (like [defines](defines) above) are concatenated while single-value fields (like [language](language)) are overridden. Project values take precedence over solution values, and will appear after the solution values in lists. Values at the same level are evaluated in the order in which they are encountered in the script.
 
-This is just an overview of configuration filtering. For more details, including a list of the available filter keywords, see the documentation for the [configuration](Scripting_Reference_-_configuration) function.
+This is just an overview of configuration filtering. For more details, including a list of the available filter keywords, see the documentation for the [configuration](configuration) function.
 
 *(I can see where this topic might be a bit confusing for newcomers, and I welcome suggestions for improving this text. Questions should be asked [in the forums](http://industriousone.com/forums/premake)).*

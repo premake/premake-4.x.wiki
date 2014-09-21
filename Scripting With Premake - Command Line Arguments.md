@@ -4,7 +4,7 @@
 
 # Command Line Arguments #
 
-Premake provides the ability to define and handle new command-line arguments from within your project script using the [newaction](Scripting_Reference_-_newaction) and [newoption](Scripting_Reference_-_newoption) functions.
+Premake provides the ability to define and handle new command-line arguments from within your project script using the [newaction](newaction) and [newoption](newoption) functions.
 
 ## Actions and Options ##
 
@@ -14,7 +14,7 @@ An *action* indicates what Premake should do on any given run. For instance, the
 
 An *option* modifies the behavior of the action. For instance, the **dotnet** option is used to change which .NET compiler set is used in the generated files. Options can accept a value, such as **--dotnet=mono** or act as a flag, like **--with-opengl**.
 
-From within your script, you can identify the current action with the [_ACTION](Scripting_Reference_-__ACTION) global variable, a string value. You can check for an option using the [_OPTIONS](Scripting_Reference_-__OPTIONS) table, which contains a list of key-value pairs. The key is the option identifier ("dotnet"), which references the command line value ("mono") or an empty string for valueless options.
+From within your script, you can identify the current action with the [_ACTION](_ACTION) global variable, a string value. You can check for an option using the [_OPTIONS](_OPTIONS) table, which contains a list of key-value pairs. The key is the option identifier ("dotnet"), which references the command line value ("mono") or an empty string for valueless options.
 
 ```
 -- delete a file if the clean action is running
@@ -28,7 +28,7 @@ targetdir ( _OPTIONS["outdir"] )
 
 ## Creating New Options ##
 
-New command-line options are created using the [newoption](Scripting_Reference_-_newoption) function, passing a table which fully describes the option. This is best illustrated with some examples.
+New command-line options are created using the [newoption](newoption) function, passing a table which fully describes the option. This is best illustrated with some examples.
 
 Here is an option intended to force the use of OpenGL in a 3D application. It serves as a simple flag, and does not take any value.
 

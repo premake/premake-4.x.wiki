@@ -16,13 +16,13 @@ You can specify a different file name using the **file** argument, like so:
 premake4 --file=myfilename.lua
 ```
 
-You can define your entire project in one script file if you want, or you can split up the projects into their own files, or any other organization you can dream up. Use the [include()](Scripting_Reference_-_include) function or Lua's **dofile()** to link all the files together.
+You can define your entire project in one script file if you want, or you can split up the projects into their own files, or any other organization you can dream up. Use the [include()](include) function or Lua's **dofile()** to link all the files together.
 
 I personally like to use just one file for simple projects, and one-file-per-project for more complex builds.
 
 ## Project Functions and Arguments ##
 
-You define your software project by calling a sequence of functions, such as [solution](Scripting_Reference_-_solution), [project](Scripting_Reference_-_project), and [defines](Scripting_Reference_-_defines). These functions set up the project state and take care of error checking and the like.
+You define your software project by calling a sequence of functions, such as [solution](solution), [project](project), and [defines](defines). These functions set up the project state and take care of error checking and the like.
 
 When calling a function with a single string constant for an argument, Lua allows you to drop the parenthesis that would normally appear around the argument list. So these two statements are functionally identical:
 

@@ -22,4 +22,4 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
-[imageoptions](Scripting Reference - imageoptions)
+[imageoptions](imageoptions)

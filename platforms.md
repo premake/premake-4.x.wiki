@@ -64,7 +64,7 @@ You can retrieve the current list of platforms by calling the function with no p
 local p = platforms()
 ```
 
-Once you have defined a list of platforms, you may use those identifiers to set up [configuration filters](Scripting Reference - configuration) and apply platform-specific settings.
+Once you have defined a list of platforms, you may use those identifiers to set up [configuration filters](configuration) and apply platform-specific settings.
 
 ```
 configuration "x64"

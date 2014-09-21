@@ -40,7 +40,7 @@ Premake will automatically figure out the library file name and directory and cr
 
 You can also use this method to create a build dependency between non-libraries. For instance, you may want to build an executable to use in the prebuild step for another project. As shown above, just put the project name in the list of links for the dependent project. Premake will recognize it as an executable and create the build dependency, but skip the link dependency.
 
-For more information, see the description of the [links](Scripting_Reference_-_links) function.
+For more information, see the description of the [links](links) function.
 
 ## Q. How do I build a Universal/64-bit/Xbox binary? ##
 
@@ -60,7 +60,7 @@ Yes, using Lua's **os.execute()** function. See the [Lua Reference Manual](http:
 
 ## Q. Why is my Windows program trying to call main() instead of WinMain()? ##
 
-Premake tries hard to make all build tools on all platforms perform as similarly as possible. So, by default, it will configure your Windows applications to call the standard **main()** entry point instead of the Windows-specific **WinMain()**. You can change this behavior by adding the [WinMain build flag](Scripting_Reference_-_flags) to your package, like so:
+Premake tries hard to make all build tools on all platforms perform as similarly as possible. So, by default, it will configure your Windows applications to call the standard **main()** entry point instead of the Windows-specific **WinMain()**. You can change this behavior by adding the [WinMain build flag](flags) to your package, like so:
 
 ```
 flags { "WinMain" }

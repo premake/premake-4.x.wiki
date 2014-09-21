@@ -20,8 +20,8 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * [postbuildcommands](Scripting Reference - postbuildcommands)
- * [prelinkcommands](Scripting Reference - prelinkcommands)
+ * [postbuildcommands](postbuildcommands)
+ * [prelinkcommands](prelinkcommands)
 
 ## Examples ##
 

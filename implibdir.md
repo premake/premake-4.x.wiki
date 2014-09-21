@@ -22,10 +22,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * [implibname](Scripting Reference - implibname)
- * [implibextension](Scripting Reference - implibextension)
- * [implibprefix](Scripting Reference - implibprefix)
- * [implibsuffix](Scripting Reference - implibsuffix)
+ * [implibname](implibname)
+ * [implibextension](implibextension)
+ * [implibprefix](implibprefix)
+ * [implibsuffix](implibsuffix)
 
 ## Examples ##
 

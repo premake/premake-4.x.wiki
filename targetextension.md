@@ -22,10 +22,10 @@ Solutions, projects, and configurations.
 
 ## See Also ##
 
- * [targetname](Scripting Reference - targetname)
- * [targetdir](Scripting Reference - targetdir)
- * [targetprefix](Scripting Reference - targetprefix)
- * [targetsuffix](Scripting Reference - targetsuffix)
+ * [targetname](targetname)
+ * [targetdir](targetdir)
+ * [targetprefix](targetprefix)
+ * [targetsuffix](targetsuffix)
 
 ## Examples ##
 
