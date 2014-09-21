@@ -14,4 +14,5 @@ In this section, I'll show you how to create project scripts for Premake.
  * [Configurations](Scripting_With_Premake_-_Configurations)
  * [Platforms](Scripting_With_Premake_-_Platforms)
  * [Build Settings](Scripting_With_Premake_-_Build_Settings)
+ * [Using Precompiled Headers](Using Precompiled Headers)
  * [Command Line Arguments](Scripting_With_Premake_-_Command_Line_Arguments)
