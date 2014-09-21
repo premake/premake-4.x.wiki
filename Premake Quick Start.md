@@ -17,30 +17,32 @@ Premake is a small (around 200K) command line executable, delivered as a single 
 The simplest Premake command is:
 
 ```
-premake4 action
+premake4 [action]
 ```
 
-Usually you would like Premake to generate project files for a particular toolset, in which case *action* is one of these toolset identifiers:
+Premake defines the following list of actions out of the box which generate project files for a particular toolset. It is also possible to define custom actions.
 
-|   |   |
-|---|---|
-| **vs2010**     | Visual Studio 2010 (or Express) |
-| **vs2008**     | Visual Studio 2008 (or Express) |
-| **vs2005**     | Visual Studio 2005 (or Express), [SharpDevelop](http://sharpdevelop.net/OpenSource/SD/), or [MonoDevelop](http://monodevelop.com/) |
-| **vs2003**     | Visual Studio 2003 |
-| **vs2002**     | Visual Studio 2002 |
-| **gmake**      | [GNU Make](http://www.gnu.org/software/make/) (including [Cygwin](http://www.cygwin.com/) and [MinGW](http://www.mingw.org/)) |
-| **xcode3**     | [Apple Xcode 3](http://developer.apple.com/tools/xcode/) |
-| **codeblocks** | [Code::Blocks](http://www.codeblocks.org/) |
-| **codelite**   | [CodeLite](http://codelite.org/) |
+| Action     | Description                                                         |
+|------------|---------------------------------------------------------------------|
+| vs2013     | Generate Visual Studio 2013 project files (coming in Premake 4.4)   |
+| vs2012     | Generate Visual Studio 2012 project files (coming in Premake 4.4)   |
+| vs2010     | Generate Visual Studio 2010 project files                           |
+| vs2008     | Generate Visual Studio 2008 project files                           |
+| vs2005     | Generate Visual Studio 2005 project files                           |
+| vs2003     | Generate Visual Studio 2003 project files                           |
+| vs2002     | Generate Visual Studio 2002 project files                           |
+| gmake      | Generate GNU Makefiles (including [Cygwin][2] and [MinGW][3])       |
+| xcode3     | Generate Apple Xcode 3 project files                                |
+| codeblocks | Generate [Code::Blocks][4] project files                            |
+| codelite   | Generate [CodeLite][5] project files                                |
 
-You can see a complete list of actions and other options by typing:
+You can see a complete list of the actions and other options supported by a project with the command:
 
 ```
 premake4 --help
 ```
 
-Once the files have been generated you can load the solution or workspace into your IDE and build as you normally would.
+Once the project files have been generated you can load the solution or workspace into your IDE and build as you normally would.
 
 ## Using the Generated Makefiles ##
 
@@ -69,3 +71,9 @@ Premake generated makefiles do *not* support a **make install** step. Instead, p
 If you are having trouble building your project, start by contacting the project manager. If you are having trouble building or using Premake, [visit our Support page](http://industriousone.com/premake/help) and I'll try to help you out.
 
 To learn how to use Premake for your own software projects see [Scripting With Premake](Scripting_With_Premake).
+
+[1]: http://industriousone.com/premake-quick-start
+[2]: http://www.cygwin.com/
+[3]: http://www.mingw.org/
+[4]: http://www.codeblocks.org/
+[5]: http://codelite.org/
