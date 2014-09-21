@@ -30,10 +30,6 @@ If you would like to view this guide offline, a [printer-friendly version](http:
  * [Scripting Reference](Scripting_Reference)
  * [Extending Premake](Extending_Premake)
 
-## Learning Premake ##
-
-* [Using Precompiled Headers](Using_Precompiled_Headers)
-
 ## API Reference ##
 
 * [Project API](Project_API)
