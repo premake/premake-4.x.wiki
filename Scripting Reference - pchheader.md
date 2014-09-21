@@ -4,31 +4,47 @@
 
 # pchheader #
 
-The **pchheader** function sets the main header file for precompiled header support.
+The **pchheader** function specifies the #include form of the precompiled header file name.
 
 ```
-pchheader "file"
+#!lua
+pchheader ("name.h")
 ```
+
+See [Using Precompiled Headers][1] for more information.
 
 If no header file is set, the toolset default settings will be used.
 
-**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/pchheader)**.
-
-## Applies To ##
-
-Projects only.
 
 ## Parameters ##
 
-*file* is the name of the header file, as it is specified in your source file #include statements.
+*name.h* is the name of the precompiled header, *as it is specified in the #include statements of the project source code. If your source code includes the header like this:
+
+```
+#!c
+#include "myproject.h"
+```
+
+...specify the header in your script like this, even if the file itself is located on a different path relative to the project (and presumably found at compile time via the include file search paths):
+
+```
+#!lua
+pchheader "myproject.h"
+```
+
+## Applies To ##
+
+Project configurations.
+
+## Availability ##
+
+Premake 4.0 and up.
 
 ## See Also ##
 
-[pchsource](Scripting Reference - pchsource)
+ * [Using Precompiled Headers][1]
+ * [pchsource][2]
 
-## Examples ##
 
-```
-pchheader "afxwin.h"
-pchsource "afxwin.cpp"
-```
+[1]: /premake/premake-stable/wiki/Using%20Precompiled%20Headers
+[2]: /premake/premake-stable/wiki/pchsource
