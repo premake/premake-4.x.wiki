@@ -4,31 +4,36 @@
 
 # pchsource #
 
-The **pchsource** function sets the main source file for precompiled header support. This is only used by Visual Studio.
+The **pchsource** function specifies the C/C++ source code file which controls the compilation of the header.
 
 ```
-pchsource "file"
+#!lua
+pchsource ("sourcefile.cpp")
 ```
+
+See [Using Precompiled Headers][1] for more information.
 
 If no source file is set, the toolset default settings will be used.
 
-**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-stable/wiki/pchsource)**.
+## Parameters ##
+
+*sourcefile.cpp* is the name of the source code which triggers the compilation of the header. This file must contain the header file's #include statement as the first line of code; this is usually the only statement in the file.
+
+(Can anyone find a good link to this in the MSDN docs? They just rearranged the site and I'm not finding anything useful right now.)
 
 ## Applies To ##
 
-Projects only.
+Project configurations.
 
-## Parameters ##
+## Availability ##
 
-*file* is the name of the source file, specified relative to the currently executing script file.
+Premake 4.0 and up.
+
 
 ## See Also ##
 
-[pchheader](Scripting Reference - pchheader)
+* [Using Precompiled Headers][1]
+* [pchheader][2]
 
-## Examples ##
-
-```
-pchheader "afxwin.h"
-pchsource "afxwin.cpp"
-```
+[1]: /premake/premake-stable/wiki/Using%20Precompiled%20Headers
+[2]: /premake/premake-stable/wiki/pchheader
