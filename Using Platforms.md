@@ -10,7 +10,7 @@
 
 *One more disclaimer: I think this page is confusing. If you've got any ideas on how I might explain it better please leave a comment. Thanks!*
 
-In addition to [configurations](Scripting_With_Premake_-_Configurations), you can also target multiple hardware platforms, such as a 32-bit build and a 64-bit build. This is also known as [cross compiling](http://en.wikipedia.org/wiki/Cross-compiling). These platforms can be quickly switched between from within your IDE, or with a command-line parameter on the generated makefile.
+In addition to [configurations](Using Configurations), you can also target multiple hardware platforms, such as a 32-bit build and a 64-bit build. This is also known as [cross compiling](http://en.wikipedia.org/wiki/Cross-compiling). These platforms can be quickly switched between from within your IDE, or with a command-line parameter on the generated makefile.
 
 In addition to 32- and 64-bit builds, Premake also supports Mac OS X universal binaries, the Playstation 3, and the Xbox 360. See the [platforms](platforms) function documentation for a full list of supported platforms.
 
@@ -62,7 +62,7 @@ platforms { "x32", "x64" }
 
 ## Platform Settings ##
 
-Like any other configuration-specific value, platform-specific settings are set with [configuration filters](Scripting_With_Premake_-_Configurations). If no platform is specified to the filter, the subsequent settings will apply to all platforms.
+Like any other configuration-specific value, platform-specific settings are set with [configuration filters](Using Configurations). If no platform is specified to the filter, the subsequent settings will apply to all platforms.
 
 ```
 configuration { "debug" }

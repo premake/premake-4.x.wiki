@@ -12,7 +12,7 @@ Or maybe you just want an easy way to reconfigure your project for different sit
 
 ## Enter Premake ##
 
-Premake is a build configuration tool. Describe your C, C++, or C# software project using a [simple, easy to read syntax](Scripting_With_Premake_-_A_Sample_Script) and let Premake generate the project files for:
+Premake is a build configuration tool. Describe your C, C++, or C# software project using a [simple, easy to read syntax](A_Sample_Script) and let Premake generate the project files for:
 
  * Microsoft Visual Studio 2002-2010, including the [Express editions](http://www.microsoft.com/express)
  * GNU Make, including [Cygwin](http://www.cygwin.com/) and [MinGW](http://www.mingw.org/)
@@ -22,7 +22,7 @@ Premake is a build configuration tool. Describe your C, C++, or C# software proj
  * IC#Code [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/)
  * [MonoDevelop](http://www.monodevelop.com/Main_Page)
 
-Version 4.1 of Premake added [experimental support for cross-compiling](Scripting_With_Premake_-_Platforms), targeting:
+Version 4.1 of Premake added [experimental support for cross-compiling](Using Platforms), targeting:
 
  * 32- and 64-bit builds
  * Mac OS X 32- and 64-bit universal binaries

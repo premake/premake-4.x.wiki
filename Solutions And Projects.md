@@ -8,7 +8,7 @@ Starting with Premake 4.0 I am following the Visual Studio naming conventions fo
 
 ## Solutions ##
 
-At the top level of every build is a solution, acting as a container and meta-project (other tools use the term workspace). Solutions define a common set of [configurations](Scripting_With_Premake_-_Configurations) and encapsulate one or more projects (see below). You can define build-wide settings at the solution level; these will apply to all of the projects contained by that solution.
+At the top level of every build is a solution, acting as a container and meta-project (other tools use the term workspace). Solutions define a common set of [configurations](Using Configurations) and encapsulate one or more projects (see below). You can define build-wide settings at the solution level; these will apply to all of the projects contained by that solution.
 
 Solutions are defined using the [solution](solution) function. Most builds will need only a single solution, but you are free to create more if needed. Configurations are specified using the [configurations](configurations) function; see the next section for more information.
 

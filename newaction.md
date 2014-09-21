@@ -4,7 +4,7 @@
 
 # newaction #
 
-The **newaction** function registers a new command-line action argument. For more information, see [Command Line Arguments](Scripting With Premake - Command Line Arguments).
+The **newaction** function registers a new command-line action argument. For more information, see [Command Line Arguments](Command Line Arguments).
 
 ```
 newaction (description)
@@ -22,7 +22,7 @@ newaction (description)
 
 ## See Also ##
 
-[Command Line Arguments](Scripting With Premake - Command Line Arguments)
+[Command Line Arguments](Command Line Arguments)
 
 ## Examples ##
 

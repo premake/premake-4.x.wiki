@@ -64,7 +64,7 @@ Remove all generated binaries and intermediate files with:
 make clean
 ```
 
-Premake generated makefiles do *not* support a **make install** step. Instead, project owners are encouraged to [add an install action](Scripting_With_Premake_-_Command_Line_Arguments) to their Premake scripts, which has the advantage of working with any toolset on any platform. You can check for the existence of an install action by viewing the help (run **premake4 --help** in the project directory).
+Premake generated makefiles do *not* support a **make install** step. Instead, project owners are encouraged to [add an install action](Command_Line_Arguments) to their Premake scripts, which has the advantage of working with any toolset on any platform. You can check for the existence of an install action by viewing the help (run **premake4 --help** in the project directory).
 
 ## Next Steps ##
 

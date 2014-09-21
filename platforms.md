@@ -12,7 +12,7 @@ The **platforms** function specifies a set of target hardware platforms for a so
 platforms { "identifiers" }
 ```
 
-Please see the [Platforms section of the user guide](Scripting With Premake - Platforms) for a lot more information on platforms and how they are used by Premake.
+Please see the [Platforms section of the user guide](Using Platforms) for a lot more information on platforms and how they are used by Premake.
 
 **Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-dev/wiki/platforms)**.
 

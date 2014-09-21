@@ -52,7 +52,7 @@ make config=releaseuniv clean
 make config=releaseuniv
 ```
 
-Best practice is to clean before building a new platform. See [Platforms](Scripting_With_Premake_-_Platforms) for more information. This feature requires Premake 4.1 or later.
+Best practice is to clean before building a new platform. See [Platforms](Using Platforms) for more information. This feature requires Premake 4.1 or later.
 
 ## Q. Is it possible to invoke external tools? ##
 

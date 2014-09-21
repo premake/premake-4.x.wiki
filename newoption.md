@@ -4,7 +4,7 @@
 
 # newoption #
 
-The **newoption** function registers a new command-line option argument. For more information, see [Command Line Arguments](Scripting With Premake - Command Line Arguments).
+The **newoption** function registers a new command-line option argument. For more information, see [Command Line Arguments](Command Line Arguments).
 
 ```
 newoption (description)
@@ -23,7 +23,7 @@ newoption (description)
 
 ## See Also ##
 
-[Command Line Arguments](Scripting With Premake - Command Line Arguments)
+[Command Line Arguments](Command Line Arguments)
 
 ## Examples ##
 
