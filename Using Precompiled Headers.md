@@ -1,3 +1,9 @@
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Using Precompiled Headers
+
+---
+
+# Precompiled Headers #
+
 Due to differences between how the different toolsets handle precompiled headers, this subject is far more complex than it needs to be.
 
 Visual Studio requires two pieces of information in order to enable precompiled headers: the *header file* to be precompiled, and a *source file* to trigger and control the compilation. In a default, out-of-the-box Visual Studio generated C++ project, these are called *stdafx.h* and *stdafx.cpp* respectively. You can set these in Premake like so:
