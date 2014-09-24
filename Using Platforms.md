@@ -1,4 +1,4 @@
-[Home](Home) > [Scripting With Premake](Scripting With Premake) > Platforms
+[Home](Home) > [Scripting With Premake](Scripting With Premake) > Using Platforms
 
 ---
 
