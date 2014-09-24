@@ -77,8 +77,7 @@ If, for whatever reason, you can't follow the Visual Studio convention on your o
     configuration "vs*"  -- for Visual Studio actions
         pchheader "stdafx.h"
         pchsource "stdafx.cpp"
-
-    #!lua
+    
     configuration "not vs*"  -- for everything else
         pchheader "includes/std.afx.h"
 
