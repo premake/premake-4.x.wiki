@@ -7,6 +7,7 @@
 The **implibdir** function specifies the import library output directory. Import libraries are generated for Windows DLL projects.
 
 ```
+#!lua
 implibdir ("path")
 ```
 
@@ -30,5 +31,6 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 implibdir "../Libraries"
 ```

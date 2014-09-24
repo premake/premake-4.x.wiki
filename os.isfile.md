@@ -7,6 +7,7 @@
 The **os.isfile** function checks for the existence of file.
 
 ```
+#!lua
 os.isfile("path")
 ```
 

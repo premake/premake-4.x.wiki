@@ -7,6 +7,7 @@
 The **excludes** function removes files, added with the [files](files) function, from a project.
 
 ```
+#!lua
 excludes { "file_list" }
 ```
 
@@ -25,6 +26,7 @@ Examples
 Add all C files in a directory, and then exclude a specific file.
 
 ```
+#!lua
 files { "*.c" }
 excludes { "a_file.c" }
 ```
@@ -32,6 +34,7 @@ excludes { "a_file.c" }
 Add an entire directory tree of C files, and then exclude one particular directory.
 
 ```
+#!lua
 files { "**.c" }
 excludes { "tests/*.c" }
 ```

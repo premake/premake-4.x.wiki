@@ -7,6 +7,7 @@
 The **path.getdrive** function returns the drive letter portion of a path, if present.
 
 ```
+#!lua
 p = path.getdrive("path")
 ```
 

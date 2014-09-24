@@ -7,6 +7,7 @@
 The **os.outputof** function runs a shell command and returns the output.
 
 ```
+#!lua
 result = os.outputof("command")
 ```
 
@@ -21,6 +22,7 @@ The output of the command.
 ## Examples ##
 
 ```
+#!lua
 -- Get the ID for the host processor architecture
 local proc = os.outputof("uname -p")
 ```

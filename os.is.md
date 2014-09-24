@@ -7,6 +7,7 @@
 The **os.is** function checks the current operating system identifier against a particular value.
 
 ```
+#!lua
 os.is("id")
 ```
 

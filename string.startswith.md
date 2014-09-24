@@ -7,6 +7,7 @@
 The **string.startswith** function returns true if the given string starts with the provided sequence.
 
 ```
+#!lua
 string.startswith("haystack", "needle")
 ```
 

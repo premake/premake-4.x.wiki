@@ -7,6 +7,7 @@
 The **path.getrelative** function computes a relative path from one directory to another.
 
 ```
+#!lua
 p = path.getrelative("src", "dest")
 ```
 

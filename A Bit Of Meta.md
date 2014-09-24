@@ -27,6 +27,7 @@ You define your software project by calling a sequence of functions, such as [so
 When calling a function with a single string constant for an argument, Lua allows you to drop the parenthesis that would normally appear around the argument list. So these two statements are functionally identical:
 
 ```
+#!lua
 solution("MySolution")
 solution "MySolution"
 ```
@@ -34,6 +35,7 @@ solution "MySolution"
 I find the latter form a bit more readable. The same goes with a single list argument:
 
 ```
+#!lua
 defines({"DEBUG", "TRACE"})
 defines {"DEBUG", "TRACE"}
 ```
@@ -41,6 +43,7 @@ defines {"DEBUG", "TRACE"}
 If you want to use a variable as an argument, or the result of a calculation, then you must use the parenthesis:
 
 ```
+#!lua
 local lang = "C++"
 language (lang)   -- need the parenthesis here
  
@@ -52,6 +55,7 @@ location ("build/" .. _ACTION)  -- and here too
 Many of Premake's functions accept a list of values as a parameter. For instance, a list of source code files, or defined symbols, or build flags. When defining a list of values you need to surround them in curly brackets, Lua's syntax for a list. If you only want to set a single value, you can leave off the brackets if you like.
 
 ```
+#!lua
 defines { "DEBUG", "TRACE" }  -- defines multiple values
 defines "NDEBUG"              -- defines a single value
 ```
@@ -59,6 +63,7 @@ defines "NDEBUG"              -- defines a single value
 There are also functions that only accept a single value, such as solution and project names, the project kind and language, and so on. If you try to pass a list to these function you'll get an error. These string values may be delimited with single (') or double (") quotes.
 
 ```
+#!lua
 language "C++"
 kind 'ConsoleApp'
 ```

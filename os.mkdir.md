@@ -7,6 +7,7 @@
 The **os.mkdir** function creates a new directory.
 
 ```
+#!lua
 os.mkdir("path")
 ```
 

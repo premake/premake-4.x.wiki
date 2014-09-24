@@ -7,6 +7,7 @@
 The **os.getcwd** function gets the current working directory.
 
 ```
+#!lua
 cwd = os.getcwd()
 ```
 

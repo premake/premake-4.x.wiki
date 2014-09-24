@@ -7,6 +7,7 @@
 The **path.getname** function returns the file name and extension, with any directory information removed.
 
 ```
+#!lua
 p = path.getname("path")
 ```
 

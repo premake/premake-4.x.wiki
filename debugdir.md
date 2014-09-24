@@ -7,6 +7,7 @@
 The **debugdir** function sets the working directory for the integrated debugger.
 
 ```
+#!lua
 debugdir "path"
 ```
 
@@ -27,6 +28,7 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 configuration "Debug"
    debugdir "bin/debug"
 ```

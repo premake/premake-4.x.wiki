@@ -7,6 +7,7 @@
 The **includedirs** function specifies the include file search paths.
 
 ```
+#!lua
 includedirs { "paths" }
 ```
 
@@ -25,11 +26,13 @@ Solutions, projects, and configurations.
 Define two include file search paths.
 
 ```
+#!lua
 includedirs { "../lua/include", "../zlib" }
 ```
 
 You can also use wildcards to match multiple directories. The * will match against a single directory, ** will recurse into subdirectories as well.
 
 ```
+#!lua
 includedirs { "../includes/**" }
 ```

@@ -7,6 +7,7 @@
 The **os.rmdir** function removes an existing directory as well as any files or subdirectories it contains.
 
 ```
+#!lua
 os.rmdir("path")
 ```
 

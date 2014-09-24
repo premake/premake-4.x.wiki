@@ -7,6 +7,7 @@
 The **linkoptions** function passes arguments directly to the linker command line without translation.
 
 ```
+#!lua
 linkoptions { "options" }
 ```
 
@@ -25,6 +26,7 @@ Solutions, projects, and configurations.
 Use `pkg-config` style configuration when building on Linux with GCC. Build options are always linker specific and should be targeted to a particular toolset.
 
 ```
+#!lua
 configuration { "linux", "gmake" }
   linkoptions { "`wx-config --libs`" }
 ```

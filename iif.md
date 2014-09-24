@@ -7,6 +7,7 @@
 The **iif** function implements an immediate "if" clause, returning one of two possible values.
 
 ```
+#!lua
 result = iif(condition, trueval, falseval)
 ```
 
@@ -21,11 +22,13 @@ result = iif(condition, trueval, falseval)
 ## Examples ##
 
 ```
+#!lua
 result = iif(os.is("windows"), "is windows", "is not windows")
 ```
 
 Note that all expressions are evaluated before the condition is checked; the following expression can not be implemented with an immediate if because it may try to concatenate a string value.
 
 ```
+#!lua
 result = iif(x ~= nil, "x is " .. x, "x is nil")
 ```

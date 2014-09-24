@@ -7,6 +7,7 @@
 Retrieve version information for the host operating system.
 
 ```
+#!lua
 os.getversion()
 ```
 
@@ -26,6 +27,7 @@ A table, containing the following key-value pairs:
 ## Examples ##
 
 ```
+#!lua
 local ver = os.getversion()
 print(string.format(" %d.%d.%d (%s)", 
    ver.majorversion, ver.minorversion, ver.revision,

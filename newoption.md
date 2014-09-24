@@ -7,6 +7,7 @@
 The **newoption** function registers a new command-line option argument. For more information, see [Command Line Arguments](Command Line Arguments).
 
 ```
+#!lua
 newoption (description)
 ```
 
@@ -30,6 +31,7 @@ newoption (description)
 Register a new option to select a rendering API for a 3D application.
 
 ```
+#!lua
 newoption {
    trigger     = "gfxapi",
    value       = "API",

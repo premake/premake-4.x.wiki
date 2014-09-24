@@ -31,6 +31,7 @@ Or, if you're in a POSIX environment, run the **./test** shell script. I am usin
 Lua allows the creation of namespaces (of a sort) by putting your functions into a table. This example creates a function **bar** in the namespace **premake.foo**.
 
 ```
+#!lua
 premake.foo = { }
  
 function premake.foo.bar() 

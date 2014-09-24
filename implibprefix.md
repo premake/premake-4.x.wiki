@@ -7,6 +7,7 @@
 The **implibprefix** function specifies the import library file name prefix. Import libraries are generated for Windows DLL projects.
 
 ```
+#!lua
 implibprefix ("prefix")
 ```
 
@@ -30,11 +31,13 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 implibprefix "plugin"
 ```
 
 The prefix may also be set to an empty string for no prefix.
 
 ```
+#!lua
 implibprefix ""
 ```

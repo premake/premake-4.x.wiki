@@ -7,6 +7,7 @@
 The **path.translate** function converts the file separators in a path.
 
 ```
+#!lua
 path.translate("path", "newsep")
 ```
 

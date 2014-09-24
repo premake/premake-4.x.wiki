@@ -7,6 +7,7 @@
 The **newaction** function registers a new command-line action argument. For more information, see [Command Line Arguments](Command Line Arguments).
 
 ```
+#!lua
 newaction (description)
 ```
 
@@ -29,6 +30,7 @@ newaction (description)
 Register a new action to install the software project.
 
 ```
+#!lua
 newaction {
    trigger     = "install",
    description = "Install the software",

@@ -7,6 +7,7 @@
 The **string.endswith** function returns true if the given string ends with the provided sequence.
 
 ```
+#!lua
 string.endswith("haystack", "needle")
 ```
 

@@ -7,6 +7,7 @@
 The **libdirs** function specifies the library search paths.
 
 ```
+#!lua
 libdirs { "paths" }
 ```
 
@@ -27,11 +28,13 @@ paths specifies a list of library search directories. Paths should be specified 
 Define two library file search paths.
 
 ```
+#!lua
 libdirs { "../lua/libs", "../zlib" }
 ```
 
 You can also use wildcards to match multiple directories. The * will match against a single directory, ** will recurse into subdirectories as well.
 
 ```
+#!lua
 libdirs { "../libs/**" }
 ```

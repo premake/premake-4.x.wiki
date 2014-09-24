@@ -7,6 +7,7 @@
 The **solution** function creates a new solution and makes it active.
 
 ```
+#!lua
 solution ("name")
 ```
 
@@ -25,18 +26,21 @@ The function returns the active solution object; see [The Solution Object](#mark
 Create a new solution named "MySolution".
 
 ```
+#!lua
 solution "MySolution"
 ```
 
 You can retrieve the currently active solution object by calling **solution** with no parameters.
 
 ```
+#!lua
 local sln = solution()
 ```
 
 You can the global variable **_SOLUTIONS** to list out all of the currently defined solutions.
 
 ```
+#!lua
 for i, sln in ipairs(_SOLUTIONS) do
    print(sln.name)
 end

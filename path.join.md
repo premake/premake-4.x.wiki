@@ -7,6 +7,7 @@
 The **path.join** function joins two path portions together into a single path.
 
 ```
+#!lua
 path.join("leading", "trailing")
 ```
 
@@ -23,6 +24,7 @@ A merged path.
 ## Examples ##
 
 ```
+#!lua
 -- returns "MySolution/MyProject"
 p = path.join("MySolution", "MyProject")
  

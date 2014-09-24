@@ -7,6 +7,7 @@
 The **os.chdir** function changes the current working directory.
 
 ```
+#!lua
 os.chdir("path")
 ```
 

@@ -7,6 +7,7 @@
 The **language** function sets the programming language used by a project.
 
 ```
+#!lua
 language ("lang")
 ```
 
@@ -25,11 +26,13 @@ Solutions and projects.
 Set the project language to C++.
 
 ```
+#!lua
 language "C++"
 ```
 
 Set the project language to C#
 
 ```
+#!lua
 language "C#"
 ```

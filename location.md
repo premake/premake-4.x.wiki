@@ -7,6 +7,7 @@
 The **location** function sets the destination directory for a generated solution or project file.
 
 ```
+#!lua
 location ("path")
 ```
 
@@ -27,6 +28,7 @@ Solutions and projects.
 Set the destination directory for a solution. Setting the location for a project works the same way.
 
 ```
+#!lua
 solution "MySolution"
   location "../build"
 ```
@@ -34,5 +36,6 @@ solution "MySolution"
 If you plan to build with multiple tools from the same source tree you might want to split up the project files by toolset. The [_ACTION](_ACTION) global variable contains the current toolset identifier, as specified on the command line. Note that Lua syntax requires parenthesis around the function parameters in this case.
 
 ```
+#!lua
 location ("../build/" .. _ACTION)
 ```

@@ -7,6 +7,7 @@
 The **table.contains** function determines if an array contains a particular value.
 
 ```
+#!lua
 table.contains(arr, value)
 ```
 

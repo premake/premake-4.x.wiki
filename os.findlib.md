@@ -7,6 +7,7 @@
 The **os.findlib** function scans the well-known system locations looking for a library file.
 
 ```
+#!lua
 p = os.findlib("libname")
 ```
 

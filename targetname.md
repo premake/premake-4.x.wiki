@@ -7,6 +7,7 @@
 The **targetname** function specifies the base file name for the compiled binary target.
 
 ```
+#!lua
 targetname ("name")
 ```
 
@@ -30,5 +31,6 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 targetname "mytarget"
 ```

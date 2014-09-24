@@ -7,6 +7,7 @@
 The **links** function specifies a list of libraries and projects to link against.
 
 ```
+#!lua
 links { "references" }
 ```
 
@@ -29,6 +30,7 @@ When linking against system libraries, do not include any prefix or file extensi
 Link against some system libraries.
 
 ```
+#!lua
 configuration "windows"
    links { "user32", "gdi32" }
  
@@ -43,6 +45,7 @@ configuration "macosx"
 In a solution with two projects, link the library into the executable. Note that the project name is used to specify the link; Premake will automatically figure out the correct library file name and directory and create a project dependency.
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Debug", "Release" }
    language "C++"
@@ -60,6 +63,7 @@ solution "MySolution"
 You may also create links between non-library projects. In this case, Premake will generate a build dependency (the linked project will build first), but not an actual link. In this example, MyProject uses a build dependency to ensure that MyTool gets built first. It then uses MyTool as part of its build process.
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Debug", "Release" }
    language "C++"

@@ -24,6 +24,7 @@ However, when people ask this question they are really asking how to link agains
 So if I have a library project called "MyLibrary"...
 
 ```
+#!lua
 project "MyLibrary"
    kind "SharedLib"
 ```
@@ -31,6 +32,7 @@ project "MyLibrary"
 ...I can link against it like this.
 
 ```
+#!lua
 project "MyExecutable"
    kind "ConsoleApp"
    links { "MyLibrary" }
@@ -63,6 +65,7 @@ Yes, using Lua's **os.execute()** function. See the [Lua Reference Manual](http:
 Premake tries hard to make all build tools on all platforms perform as similarly as possible. So, by default, it will configure your Windows applications to call the standard **main()** entry point instead of the Windows-specific **WinMain()**. You can change this behavior by adding the [WinMain build flag](flags) to your package, like so:
 
 ```
+#!lua
 flags { "WinMain" }
 ```
 

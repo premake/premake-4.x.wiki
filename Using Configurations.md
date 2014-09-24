@@ -13,6 +13,7 @@ A *configuration* is a collection of flags and options to apply to a build, incl
 At the solution level, specify your list of possible configurations by calling the [configurations](configurations) function and passing it a list of names.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
 ```
@@ -20,6 +21,7 @@ solution "MySolution"
 You are not limited to these two standard names. For instance, if your project can be built as both as both static or shared libraries, you might use this instead:
 
 ```
+#!lua
   configurations { "DebugLib", "DebugDLL", "ReleaseLib", "ReleaseDLL" }
 ```
 
@@ -32,6 +34,7 @@ Premake provides a great deal of flexibility when it comes to configuring your b
 For example, you can define a symbol across all configurations of all projects by setting it at the solution level, before any filters are enabled.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
  
@@ -41,6 +44,7 @@ solution "MySolution"
 Or, using the [configuration](configuration) function, you can limit it to a particular configuration.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
  
@@ -51,6 +55,7 @@ solution "MySolution"
 The same rules hold true at the project level.
 
 ```
+#!lua
 project "MyProject"
  
    defines { "TRACE" }         -- this will be applied to every configuration

@@ -7,6 +7,7 @@
 The **files** function adds files to a project.
 
 ```
+#!lua
 files { "file_list" }
 ```
 
@@ -27,17 +28,20 @@ If a wildcard matches more files than you would like, you may filter the list us
 Add two files to the current project.
 
 ```
+#!lua
 files { "hello.cpp", "goodbye.cpp" }
 ```
 
 Add all C++ files from the **src/** directory to the project.
 
 ```
+#!lua
 files { "src/*.cpp" }
 ```
 
 Add all C++ files from the **src/** directory, and any subdirectories.
 
 ```
+#!lua
 files { "src/**.cpp" }
 ```

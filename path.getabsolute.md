@@ -7,6 +7,7 @@
 The **path.getabsolute** function converts a relative path an absolute path.
 
 ```
+#!lua
 p = path.getabsolute("path")
 ```
 

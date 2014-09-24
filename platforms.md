@@ -9,6 +9,7 @@ Platform support is a new, experimental feature which will be introduced in **Pr
 The **platforms** function specifies a set of target hardware platforms for a solution. This is an optional setting; if it is not provided the toolset's default behavior will be used.
 
 ```
+#!lua
 platforms { "identifiers" }
 ```
 
@@ -45,6 +46,7 @@ The function returns the current list of target platforms for the active solutio
 
 Provide a generic build that will work anywhere, as well as a Mac OS X Universal build.
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
   platforms { "native", "universal" }
@@ -53,6 +55,7 @@ solution "MySolution"
 Provide 32- and 64-bit specific build targets. No generic build is provided, so one of these two platforms must always be used. Do this only if your software requires knowledge of the underlying architecture at build time, otherwise include "native" to provide a generic build.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
   platforms { "x32", "x64" }
@@ -61,12 +64,14 @@ solution "MySolution"
 You can retrieve the current list of platforms by calling the function with no parameters.
 
 ```
+#!lua
 local p = platforms()
 ```
 
 Once you have defined a list of platforms, you may use those identifiers to set up [configuration filters](configuration) and apply platform-specific settings.
 
 ```
+#!lua
 configuration "x64"
   defines "IS_64BIT"
  

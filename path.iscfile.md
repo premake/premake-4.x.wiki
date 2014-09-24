@@ -7,6 +7,7 @@
 The **path.iscfile** function returns true if the specified path represents a C source code file, based on its file extension.
 
 ```
+#!lua
 path.iscfile("path")
 ```
 

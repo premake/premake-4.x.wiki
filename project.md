@@ -7,8 +7,10 @@
 The **project** function creates a new project and makes it active.
 
 ```
+#!lua
 project ("name")
 ```
+
 Projects contain all of the settings necessary to build a single binary target, and are synonymous with a Visual Studio project. These settings include the list of source code files, the programming language used by those files, compiler flags, include directories, and which libraries to link against.
 
 Every project belongs to a solution.
@@ -30,6 +32,7 @@ solution
 Create a new project named "MyProject". Note that a solution must exist to contain the project. The indentation is for readability and is optional.
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Debug", "Release" }
  
@@ -39,12 +42,14 @@ solution "MySolution"
 You can retrieve the currently active project object by calling **project** with no parameters.
 
 ```
+#!lua
 local prj = project()
 ```
 
 You can retrieve the list of projects associated with a solution using the **projects** field on the solution object, which may then be iterated over.
 
 ```
+#!lua
 local prjs = solution().projects
 for i, prj in ipairs(prjs) do
    print(prj.name)

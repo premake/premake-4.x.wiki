@@ -7,6 +7,7 @@
 The **string.findlast** function finds the last instance of a pattern within a string.
 
 ```
+#!lua
 string.endswith("str", "pattern", plain)
 ```
 

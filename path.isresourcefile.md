@@ -7,6 +7,7 @@
 The **path.isresourcefile** function returns true if the specified path represents a Windows resource file, based on its file extension.
 
 ```
+#!lua
 path.isresourcefile("path")
 ```
 

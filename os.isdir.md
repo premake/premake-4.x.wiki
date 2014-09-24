@@ -7,6 +7,7 @@
 The **os.isdir** function checks for the existence of directory.
 
 ```
+#!lua
 os.isdir("path")
 ```
 

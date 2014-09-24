@@ -7,6 +7,7 @@
 The **os.pathsearch** function searches a collection of paths for a particular file.
 
 ```
+#!lua
 p = os.pathsearch("fname", "path1", ...)
 ```
 
@@ -23,5 +24,6 @@ The path to the directory which contains the file, if found. Otherwise, nil.
 ## Examples ##
 
 ```
+#!lua
 local p = os.pathsearch("mysystem.config", "./config:/usr/local/etc:/etc")
 ```

@@ -7,6 +7,7 @@
 The **path.getdirectory** function returns the directory portion of a path, with any file name removed.
 
 ```
+#!lua
 p = path.getdirectory("path")
 ```
 

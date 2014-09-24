@@ -7,6 +7,7 @@
 The **configuration** function limits the subsequent build settings to a particular environment.
 
 ```
+#!lua
 configuration { "keywords" }
 ```
 
@@ -38,6 +39,7 @@ The function returns the current configuration object; see [The Configuration Bl
 Define a new symbol which applies only to debug builds; assumes a configuration named "Debug" was defined as part of the solution.
 
 ```
+#!lua
 configuration "Debug"
   defines { "_DEBUG" }
 ```
@@ -45,6 +47,7 @@ configuration "Debug"
 Define a symbol only when targeting Visual Studio 2005.
 
 ```
+#!lua
 configuration "vs2005"
   defines { "VISUAL_STUDIO_2005" }
 ```
@@ -52,6 +55,7 @@ configuration "vs2005"
 Wildcards can be used to match multiple terms. Define a symbol for all versions of Visual Studio.
 
 ```
+#!lua
 configuration "vs*"
   defines { "VISUAL_STUDIO_2005" }
 ```
@@ -59,6 +63,7 @@ configuration "vs*"
 Although support is currently quite limited (only [buildaction](buildaction) works so far), you may also apply settings to a particular file or set of files. This example sets the build action for all PNG image files.
 
 ```
+#!lua
 configuration "*.png"
   buildaction "Embed"
 ```
@@ -66,6 +71,7 @@ configuration "*.png"
 In the case of files you may also use the ** wildcard, which will recurse into subdirectories.
 
 ```
+#!lua
 configuration "**.png"
   buildaction "Embed"
 ```
@@ -73,6 +79,7 @@ configuration "**.png"
 If multiple keywords are specified, they will be treated as a logical AND. All terms must be present for the block to be applied. This example will apply the symbol only for debug builds on Mac OS X.
 
 ```
+#!lua
 configuration { "debug", "macosx" }
   defines { "DEBUG_MACOSX" }
 ```
@@ -82,6 +89,7 @@ Multiple terms must use Lua's curly bracket list syntax.
 You can use the **or** modifier to match against multiple, specific terms.
 
 ```
+#!lua
 configuration "linux or macosx"
   defines { "LINUX_OR_MACOSX" }
 ```
@@ -89,6 +97,7 @@ configuration "linux or macosx"
 You can also use not to apply the settings to all environments where the identifier is not set.
 
 ```
+#!lua
 configuration "not windows"
   defines { "NOT_WINDOWS" }
 ```
@@ -96,6 +105,7 @@ configuration "not windows"
 Finally, you can reset the configuration filter and remove all active keywords by passing the function an empty table.
 
 ```
+#!lua
 configuration {}
 ```
 

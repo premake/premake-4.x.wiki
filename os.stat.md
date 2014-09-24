@@ -7,6 +7,7 @@
 The **os.stat** function retrieves information about a file.
 
 ```
+#!lua
 info = os.stat("path")
 ```
 

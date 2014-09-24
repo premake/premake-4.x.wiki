@@ -7,6 +7,7 @@
 The **table.implode** function merges an array of items into a single, formatted string.
 
 ```
+#!lua
 table.implode(arr, "before", "after", "between")
 ```
 

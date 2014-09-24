@@ -7,12 +7,14 @@
 The **include** function looks for a file named **premake4.lua** in a specified directory, and includes it in the current script.
 
 ```
+#!lua
 include "directory"
 ```
 
 This is equivalent to:
 
 ```
+#!lua
 dofile "directory/premake4.lua"
 ```
 
@@ -29,6 +31,7 @@ Any values returned by the included script are passed through to the caller.
 ## Examples ##
 
 ```
+#!lua
 -- runs "src/MyApplication/premake4.lua"
 include "src/MyApplication"
  

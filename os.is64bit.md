@@ -7,6 +7,7 @@
 The **os.is64bit** function determines if the host is using a 64-bit processor.
 
 ```
+#!lua
 os.is64bit()
 ```
 
@@ -19,6 +20,7 @@ Introduced in **Premake 4.4**.
 ## Examples ##
 
 ```
+#!lua
 if os.is64bit() then
    print("This is a 64-bit system")
 else

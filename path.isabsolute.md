@@ -7,6 +7,7 @@
 The **path.isabsolute** function returns true if the specified path is an absolute path.
 
 ```
+#!lua
 path.isabsolute("path")
 ```
 

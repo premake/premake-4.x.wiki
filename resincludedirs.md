@@ -7,6 +7,7 @@
 The **resincludedirs** function specifies the include file search paths for the resource compiler.
 
 ```
+#!lua
 resincludedirs { "paths" }
 ```
 
@@ -25,11 +26,13 @@ Solutions, projects, and configurations.
 Define two include file search paths.
 
 ```
+#!lua
 resincludedirs { "../lua/include", "../zlib" }
 ```
 
 You can also use wildcards to match multiple directories. The * will match against a single directory, ** will recurse into subdirectories as well.
 
 ```
+#!lua
 resincludedirs { "../includes/**" }
 ```

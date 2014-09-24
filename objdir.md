@@ -7,6 +7,7 @@
 The **objdir** function sets object and intermediate file directory for a project.
 
 ```
+#!lua
 objdir ("path")
 ```
 
@@ -27,6 +28,7 @@ Solutions, projects, and configurations.
 Set an object directory for a project.
 
 ```
+#!lua
 project "MyProject"
    objdir "objects"
 ```
@@ -34,6 +36,7 @@ project "MyProject"
 Set object directories per configuration.
 
 ```
+#!lua
 configuration "Debug"
   objdir "../obj_debug"
  

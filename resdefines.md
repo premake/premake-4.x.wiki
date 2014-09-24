@@ -7,6 +7,7 @@
 The **resdefines** function specifies preprocessor symbols for the resource compiler.
 
 ```
+#!lua
 resdefines { "symbols" }
 ```
 
@@ -25,11 +26,13 @@ Solutions, projects, and configurations.
 Define two new symbols in the current project.
 
 ```
+#!lua
 resdefines { "DEBUG", "TRACE" }
 ```
 
 Symbols may also assign values.
 
 ```
+#!lua
 resdefines { "CALLSPEC=__dllexport" }
 ```

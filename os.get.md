@@ -7,6 +7,7 @@
 The **os.get** function identifies the currently targeted operating system.
 
 ```
+#!lua
 id = os.get()
 ```
 
@@ -23,6 +24,7 @@ Note that this function returns the OS being targeted, which is not necessarily 
 ## Example ##
 
 ```
+#!lua
 if os.get() == "windows" then
    -- do something Windows-specific
 end

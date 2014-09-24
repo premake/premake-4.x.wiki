@@ -7,6 +7,7 @@
 The **path.rebase** function takes a relative path and makes it relative to a different location.
 
 ```
+#!lua
 path.rebase("path", "oldbase", "newbase")
 ```
 

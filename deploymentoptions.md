@@ -7,6 +7,7 @@
 The **deploymentoptions** function passes arguments directly to the deployment tool command line without translation.
 
 ```
+#!lua
 deploymentoptions { "options" }
 ```
 

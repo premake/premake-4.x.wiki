@@ -7,6 +7,7 @@
 The **os.matchdirs** function performs a wildcard match to locate one or more directories.
 
 ```
+#!lua
 matches = os.matchdirs("pattern")
 ```
 
@@ -21,6 +22,7 @@ A list of directories which match the specified pattern. May be empty.
 ## Example ##
 
 ```
+#!lua
 matches = os.matchdirs("src/*")      -- non-recursive match
 matches = os.matchdirs("src/**")     -- recursive match
  

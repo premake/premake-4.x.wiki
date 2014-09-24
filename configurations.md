@@ -7,6 +7,7 @@
 The **configurations** function specifies the set of build configurations, such as "Debug" and "Release", for a solution.
 
 ```
+#!lua
 configurations { "names" }
 ```
 
@@ -33,6 +34,7 @@ The function returns the current list of configuration names for the active solu
 Specify debug and release configurations for a solution.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
 ```
@@ -40,11 +42,13 @@ solution "MySolution"
 Add additional configurations for a dynamic link library version.
 
 ```
+#!lua
 configurations { "Debug", "Release", "DebugDLL", "ReleaseDLL" }
 ```
 
 You can retrieve the current list of configurations by calling the function with no parameters.
 
 ```
+#!lua
 local cfgs = configurations()
 ```

@@ -21,6 +21,7 @@ I'll continue to use the original file names (like **_example.lua**) through thi
 Add your new files (and any others you create later) to the script manifest at **src/_manifest.lua**.
 
 ```
+#!lua
 -- The master list of built-in scripts. Order is important! If you want to
 -- build a new script into Premake, add it to this list.
  

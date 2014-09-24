@@ -7,6 +7,7 @@
 The **path.getextension** function returns the file extension portion of a path.
 
 ```
+#!lua
 p = path.getextension("path")
 ```
 

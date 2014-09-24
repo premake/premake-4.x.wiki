@@ -7,6 +7,7 @@
 The **prelinkcommands** function specifies shell commands to run after the source files have been compiled, but before the link step.
 
 ```
+#!lua
 prelinkcommands { "commands" }
 ```
 
@@ -26,6 +27,7 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 configuration "windows"
    prelinkcommands { "copy default.config bin\\project.config" }
  

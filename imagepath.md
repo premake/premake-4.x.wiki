@@ -7,6 +7,7 @@
 The **imagepath** function sets the file name of the deployment image produced by the build.
 
 ```
+#!lua
 imagepath ("path")
 ```
 

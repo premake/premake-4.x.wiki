@@ -7,12 +7,14 @@
 The **printf** performs like its C counterpart, printing a formatted string.
 
 ```
+#!lua
 printf("format", ...)
 ```
 
 It is equivalent to this Lua code:
 
 ```
+#!lua
 print(string.format(format, unpack(arg))
 ```
 

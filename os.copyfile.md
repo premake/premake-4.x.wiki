@@ -7,6 +7,7 @@
 The **os.copyfile** function copies a file from one location to another.
 
 ```
+#!lua
 os.copyfile("source", "destination")
 ```
 

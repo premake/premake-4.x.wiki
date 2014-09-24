@@ -7,6 +7,7 @@
 The **targetsuffix** function specifies a file name suffix for the compiled binary target.
 
 ```
+#!lua
 targetsuffix ("suffix")
 ```
 
@@ -28,6 +29,7 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
+#!lua
 -- Add "-d" to debug versions of files
 configuration "Debug"
    targetsuffix "-d"
