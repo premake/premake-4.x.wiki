@@ -126,4 +126,4 @@ newaction {
 
 The actual code to be executed when the action if fired should be placed in the **execute()** function.
 
-That's the simple version. If you are interested in developing more complex actions, for instance to add support for a new toolset, see [Create a new action](Extending_Premake_-_Create_A_New_Action) in the [Extending Premake](Extending_Premake) section.
+That's the simple version. If you are interested in developing more complex actions, for instance to add support for a new toolset, see [Create a new action](Create A New Action) in the [Extending Premake](Extending_Premake) section.

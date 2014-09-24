@@ -1,4 +1,4 @@
-[Home](Home) > [Extending Premake](Extending Premake) > The Basics
+[Home](Home) > [Extending Premake](Extending Premake) > Basic Premake Extension
 
 ---
 

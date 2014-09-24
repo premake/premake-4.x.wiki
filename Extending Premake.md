@@ -10,5 +10,5 @@ This section is very much a work in progress, which I hope to gradually build up
 
 ---
 
- * [The Basics](Extending_Premake_-_The_Basics)
- * [Create A New Action](Extending_Premake_-_Create_A_New_Action)
+ * [Basic Premake Extension](Basic Premake Extension)
+ * [Create A New Action](Create A New Action)
