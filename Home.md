@@ -1,3 +1,5 @@
+**This repository has been renamed!** Please note the new URL: https://bitbucket.org/premake/premake-4.x. If you have cloned it locally, edit .hg/hgrc to adjust the URL.
+
 ## Welcome ##
 
 Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Guide**. We're still getting this set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
