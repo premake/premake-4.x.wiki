@@ -16,3 +16,7 @@ This user guide reflects the current state of the software fairly closely, but m
  * [FAQs](FAQs)
  * [Scripting Reference](Scripting_Reference)
  * [Extending Premake](Extending_Premake)
+
+## Contributing to Premake ##
+
+* [Development Roadmap](Development_Roadmap)
