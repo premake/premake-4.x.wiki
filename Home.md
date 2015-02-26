@@ -2,7 +2,10 @@
 
 ## Welcome ##
 
-Welcome to the Premake-stable wiki, the future home of the **Premake 4.x User Guide**. We're still getting this set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
+Welcome to the Premake-4.x wiki! You'll find the documentation for Premake's 4.x series of releases below.
+
+* For [Downloads, click here](http://premake.bitbucket.org/download.html)
+* For [Premake 5.0, click here](http://bitbucket.org/premake/premake-dev/)
 
 ## User Guide ##
 
