@@ -1,11 +1,9 @@
-**This repository has been renamed!** Please note the new URL: https://bitbucket.org/premake/premake-4.x. If you have cloned it locally, edit .hg/hgrc to adjust the URL.
-
 ## Welcome ##
 
 Welcome to the Premake-4.x wiki! You'll find the documentation for Premake's 4.x series of releases below.
 
 * For [Downloads, click here](http://premake.bitbucket.org/download.html)
-* For [Premake 5.0, click here](http://bitbucket.org/premake/premake-dev/)
+* For [Premake 5.0, click here](https://github.com/premake/premake-core)
 
 ## User Guide ##
 
