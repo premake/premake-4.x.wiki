@@ -13,7 +13,7 @@ objdir ("path")
 
 By default, object and intermediate files are stored in a directory named "obj" in the same directory as the project. The **objdir** function allows you to change this location.
 
-**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-dev/wiki/objdir).**
+**Updated information is available on the [new Premake wiki](https://github.com/premake/premake-core/wiki/objdir).**
 
 ## Applies To ##
 

@@ -2,8 +2,8 @@
 
 Welcome to the Premake-4.x wiki! You'll find the documentation for Premake's 4.x series of releases below.
 
-* For [Downloads, click here](http://premake.bitbucket.org/download.html)
-* For [Premake 5.0, click here](https://github.com/premake/premake-core)
+* For [Downloads, click here](http://premake.github.io/premake-core/download.html#v4)
+* For [Premake 5.0, click here](https://github.com/premake/premake-core/wiki)
 
 ## User Guide ##
 

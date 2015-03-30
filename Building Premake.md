@@ -10,7 +10,7 @@ If you downloaded a prebuilt binary package you can skip this page, which discus
 
 If you downloaded one of the [official source code release packages](http://sourceforge.net/projects/premake/files/), the project files have already been generated for you, and may be found in the **build/** directory. Skip ahead to the next section to learn about the important differences between the build configurations.
 
-Premake's [Mercurial repository](http://bitbucket.org/premake) does not contain any project files. Instead, use an [existing copy of Premake](https://sourceforge.net/project/showfiles.php?group_id=71616) to generate the files for your particular toolset and environment.
+Premake's [Git repository](https://github.com/premake/premake-4.x) does not contain any project files. Instead, use an [existing copy of Premake](http://premake.github.io/premake-core/download.html) to generate the files for your particular toolset and environment.
 
 Once you have a working Premake installed, embed the scripts by opening a console or terminal to the source code directory and running the command
 
@@ -27,10 +27,10 @@ premake4 vs2008   # for a Visual Studio 2008 solution
 
 Use the --help option to see all of the available targets. You now have a solution/makefile/workspace that you can load and build.
 
-Note that when working against the Mercurial sources it is a good idea to refresh the embedded scripts after each update.
+Note that when working against the Git sources it is a good idea to refresh the embedded scripts after each update.
 
 ```
-$ hg pull -u
+$ git pull -u
 $ premake4 embed
 ```
 

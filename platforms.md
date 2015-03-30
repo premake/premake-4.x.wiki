@@ -15,7 +15,7 @@ platforms { "identifiers" }
 
 Please see the [Platforms section of the user guide](Using Platforms) for a lot more information on platforms and how they are used by Premake.
 
-**Updated information is available on the [new Premake wiki](https://bitbucket.org/premake/premake-dev/wiki/platforms)**.
+**Updated information is available on the [new Premake wiki](https://github.com/premake/premake-core/wiki/platforms)**.
 
 ## Applies To ##
 
