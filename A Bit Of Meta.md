@@ -46,7 +46,7 @@ If you want to use a variable as an argument, or the result of a calculation, th
 #!lua
 local lang = "C++"
 language (lang)   -- need the parenthesis here
- 
+
 location ("build/" .. _ACTION)  -- and here too
 ```
 
@@ -68,4 +68,4 @@ language "C++"
 kind 'ConsoleApp'
 ```
 
-For more information on Lua programming, see the [Lua website](http://www.lua.org/) or [Programming in Lua](http://www.lua.org/pil/index.html). If you get stuck, [post a question over in the forums](http://industriousone.com/forums/premake/help) and I will do my best to help you out.
+For more information on Lua programming, see the [Lua website](http://www.lua.org/) or [Programming in Lua](http://www.lua.org/pil/index.html). If you get stuck, [post a question over in the forums](https://groups.google.com/forum/#!forum/premake-development) and I will do my best to help you out.

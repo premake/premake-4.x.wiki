@@ -37,7 +37,7 @@ For example, you can define a symbol across all configurations of all projects b
 #!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
- 
+
   defines { "MY_SYMBOL" }
 ```
 
@@ -47,7 +47,7 @@ Or, using the [configuration](configuration) function, you can limit it to a par
 #!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
- 
+
   configuration "Debug"
     defines { "MY_SYMBOL" }
 ```
@@ -57,9 +57,9 @@ The same rules hold true at the project level.
 ```
 #!lua
 project "MyProject"
- 
+
    defines { "TRACE" }         -- this will be applied to every configuration
- 
+
    configuration "Debug"
       defines { "DEBUG" }      -- this will only be applied to Debug builds
 ```
@@ -67,5 +67,3 @@ project "MyProject"
 When values are supplied at multiple levels, list fields (like [defines](defines) above) are concatenated while single-value fields (like [language](language)) are overridden. Project values take precedence over solution values, and will appear after the solution values in lists. Values at the same level are evaluated in the order in which they are encountered in the script.
 
 This is just an overview of configuration filtering. For more details, including a list of the available filter keywords, see the documentation for the [configuration](configuration) function.
-
-*(I can see where this topic might be a bit confusing for newcomers, and I welcome suggestions for improving this text. Questions should be asked [in the forums](http://industriousone.com/forums/premake)).*

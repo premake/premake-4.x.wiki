@@ -6,7 +6,7 @@
 
 Premake is built on [Lua](http://www.lua.org/about.html), a powerful, fast, light-weight scripting language. Premake scripts are really Lua programs, so anything you can do in Lua can also be done in a Premake script. To this, Premake adds functions for defining solutions, projects, and configurations as well as support for common build configuration tasks. Premake also provides conventions for defining and handling command line options and actions, allowing you to build sophisticated configuration scripts.
 
-Because of the descriptive nature of the Lua language, your build scripts will often look more like static configuration files than mini-programs. Here is an example of a fairly typical Premake script for a C++ executable. See the [Premake Cookbook](http://industriousone.com/forums/premake/premake-cookbook) for more examples of common configuration tasks.
+Because of the descriptive nature of the Lua language, your build scripts will often look more like static configuration files than mini-programs. Here is an example of a fairly typical Premake script for a C++ executable.
 
 ```
 #!lua
@@ -14,17 +14,17 @@ Because of the descriptive nature of the Lua language, your build scripts will o
 -- A solution contains projects, and defines the available configurations
 solution "MyApplication"
    configurations { "Debug", "Release" }
- 
+
    -- A project defines one build target
    project "MyApplication"
       kind "ConsoleApp"
       language "C++"
       files { "**.h", "**.cpp" }
- 
+
       configuration "Debug"
          defines { "DEBUG" }
          flags { "Symbols" }
- 
+
       configuration "Release"
          defines { "NDEBUG" }
          flags { "Optimize" }

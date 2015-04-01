@@ -33,8 +33,8 @@ Lua allows the creation of namespaces (of a sort) by putting your functions into
 ```
 #!lua
 premake.foo = { }
- 
-function premake.foo.bar() 
+
+function premake.foo.bar()
   -- do something useful
 end
 ```
@@ -43,4 +43,4 @@ I have begun moving all of Premake's internals into the **premake** namespace, b
 
 ## And finally... ##
 
-Finally, [post any questions you might have over in the forums](http://industriousone.com/forums/premake) and I will be delighted (yes, delighted) to help you out. Your questions will help me improve this documentation and Premake itself and are very much appreciated.
+Finally, [post any questions you might have over in the forums](https://groups.google.com/forum/#!forum/premake-development) and I will be delighted (yes, delighted) to help you out. Your questions will help me improve this documentation and Premake itself and are very much appreciated.

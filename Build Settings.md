@@ -19,4 +19,4 @@ Premake provides an ever-growing list of build settings that you can tweak; the 
 
 For a comprehensive list of available settings and functions, see the [Scripting Reference](Scripting_Reference) page.
 
-If you think something should be possible and you can't figure out how to do it, feel free to [post a question in the forums](http://industriousone.com/forums/premake) and someone will help you out.
+If you think something should be possible and you can't figure out how to do it, feel free to [post a question in the forums](https://groups.google.com/forum/#!forum/premake-development) and someone will help you out.

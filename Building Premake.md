@@ -80,4 +80,4 @@ This command embeds all of the scripts listed in **_manifest.lua** into **src/ho
 
 ## Confused? ##
 
-The inclusion of the Lua scripts throws a wrench in things, and I certainly understand if you have questions. I'll be glad to help you out. Leave a note [in the forums](http://industriousone.com/forums/premake) (the preferred approach), join the mailing list, or [contact me directly](http://industriousone.com/contact). Your questions will help me improve these instructions.
+The inclusion of the Lua scripts throws a wrench in things, and I certainly understand if you have questions. I'll be glad to help you out. Leave a note [in the forums](https://groups.google.com/forum/#!forum/premake-development). Your questions will help me improve these instructions.

@@ -4,11 +4,11 @@
 
 # Premake Quick Start #
 
-*A quick introduction for people who arrived here directly: [Premake](http://industriousone.com/premake) is a build configuration tool. It reads a description of a software project and generates the files for one of several different toolsets. By using Premake, software developers can save time and support more tools and users.* [Learn More](http://industriousone.com/premake).
+*A quick introduction for people who arrived here directly: Premake is a build configuration tool. It reads a description of a software project and generates the files for one of several different toolsets. By using Premake, software developers can save time and support more tools and users.* [Learn More](http://github.com/premake/premake-4.x/wiki).
 
 ## Getting Premake ##
 
-If you don't have Premake already, you can [download](http://industriousone.com/premake/download) it now.
+If you don't have Premake already, you can [download](http://premake.github.io/download.html) it now.
 
 Premake is a small (around 200K) command line executable, delivered as a single file. Just unpack the download and place the executable on your system search path or anywhere else convenient.
 
@@ -68,11 +68,11 @@ Premake generated makefiles do *not* support a **make install** step. Instead, p
 
 ## Next Steps ##
 
-If you are having trouble building your project, start by contacting the project manager. If you are having trouble building or using Premake, [visit our Support page](http://industriousone.com/premake/help) and I'll try to help you out.
+If you are having trouble building your project, start by contacting the project manager. If you are having trouble building or using Premake, [visit our Support page](https://github.com/premake/premake-4.x/wiki/Help) and I'll try to help you out.
 
 To learn how to use Premake for your own software projects see [Scripting With Premake](Scripting_With_Premake).
 
-[1]: http://industriousone.com/premake-quick-start
+[1]: https://github.com/premake/premake-4.x/wiki/Premake_Quick_Start
 [2]: http://www.cygwin.com/
 [3]: http://www.mingw.org/
 [4]: http://www.codeblocks.org/
