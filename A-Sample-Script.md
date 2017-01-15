@@ -8,7 +8,7 @@ Premake is built on [Lua](http://www.lua.org/about.html), a powerful, fast, ligh
 
 Because of the descriptive nature of the Lua language, your build scripts will often look more like static configuration files than mini-programs. Here is an example of a fairly typical Premake script for a C++ executable.
 
-```
+```lua
 #!lua
 
 -- A solution contains projects, and defines the available configurations
