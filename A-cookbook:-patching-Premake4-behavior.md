@@ -200,3 +200,36 @@ end
 ```
 
 This, in fact, copies and alters the behavior of the old Premake4 versions which don't have `premake.project.getbasename()` and causes some other Premake4 functions to make use of that newly established function.
+
+## Generate projects using the XP toolset in modern VS versions
+
+**Goal:** You want to tell Premake4 to generate a project on Visual Studio 2012 or newer, which targets Windows XP.
+
+**Solution:** We need to replace the `<PlatformToolset>` element and append `_xp` to the existing value in it. This can be achieved by adding a new option `--xp` which triggers our behavior and patching the `premake.vstudio.vc2010.configurationPropertyGroup()` function to append the `_xp` as mentioned before.
+
+```lua
+do
+    newoption { trigger = "xp", description = "Use XP-compatible toolchain for newer Visual Studio versions." }
+
+    premake.vstudio.vc2010.configurationPropertyGroup = function(cfg, cfginfo)
+        local old_captured = io.captured -- save io.captured state
+        io.capture() -- this sets io.captured = ''
+        orig_vc2010_configurationPropertyGroup(cfg, cfginfo)
+        local captured = io.endcapture()
+        assert(captured ~= nil)
+        local toolsets = { vs2012 = "v110", vs2013 = "v120", vs2015 = "v140", vs2017 = "v141" }
+        local toolset = toolsets[_ACTION]
+        if toolset then
+            if _OPTIONS["xp"] then
+                toolset = toolset .. "_xp"
+                captured = captured:gsub("(</PlatformToolset>)", "_xp%1")
+            end
+        end
+        if old_captured ~= nil then
+            io.captured = old_captured .. captured -- restore outer captured state, if any
+        else
+            io.write(captured)
+        end
+    end
+end
+```
