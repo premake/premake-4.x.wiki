@@ -40,6 +40,8 @@ end
 
 NB: If you wanted to use the action name straight, you would make use of `_ACTION` instead of `name_map[_ACTION]` above.
 
+You may also be interested in the recipe [Overriding the basename of my project does not work](#overriding-the-basename-of-my-project-does-not-work) below
+
 ## Generic approach: replace arbitrary output to Premake4-generated files
 
 **Goal:** After scouring the source for some function you can hook, you find that all the sensible choices have been declared a `local function` by Jason, the Premake4 author. However, up the call path (i.e. when finding the caller of your `local function` and the caller of that and so on) you find some non-local function. What can you possibly do?
@@ -161,3 +163,40 @@ do
     end
 end
 ```
+
+## Overriding the basename of my project does not work
+
+** Goal:** The function `premake.project.getbasename` was actually introduced by a patch I had proposed. This means there are still old Premake4 versions out there not having this functionality.
+
+**Solution:** In order to fix these, you can include the following in `premake4.lua`.
+
+```lua
+if not premake.project.getbasename then
+    print "Magic happens for old premake4 versions without premake.project.getbasename() ..."
+    -- override the function to establish the behavior we'd get after patching Premake to have premake.project.getbasename
+    premake.project.getbasename = function(prjname, pattern)
+        return pattern:gsub("%%%%", prjname)
+    end
+    -- obviously we also need to overwrite the following to generate functioning VS solution files
+    premake.vstudio.projectfile = function(prj)
+        local pattern
+        if prj.language == "C#" then
+            pattern = "%%.csproj"
+        else
+            pattern = iif(_ACTION > "vs2008", "%%.vcxproj", "%%.vcproj")
+        end
+
+        local fname = premake.project.getbasename(prj.name, pattern)
+        fname = path.join(prj.location, fname)
+        return fname
+    end
+    -- we simply overwrite the original function on older Premake versions
+    premake.project.getfilename = function(prj, pattern)
+        local fname = premake.project.getbasename(prj.name, pattern)
+        fname = path.join(prj.location, fname)
+        return path.getrelative(os.getcwd(), fname)
+    end
+end
+```
+
+This, in fact, copies and alters the behavior of the old Premake4 versions which don't have `premake.project.getbasename()` and causes some other Premake4 functions to make use of that newly established function.
