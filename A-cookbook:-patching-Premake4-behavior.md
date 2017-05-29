@@ -166,7 +166,7 @@ end
 
 ## Overriding the basename of my project does not work
 
-** Goal:** The function `premake.project.getbasename` was actually introduced by a patch I had proposed. This means there are still old Premake4 versions out there not having this functionality.
+**Goal:** The function `premake.project.getbasename` was actually introduced by a patch I had proposed. This means there are still old Premake4 versions out there not having this functionality.
 
 **Solution:** In order to fix these, you can include the following in `premake4.lua`.
 
