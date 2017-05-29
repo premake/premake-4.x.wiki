@@ -14,13 +14,37 @@ Additionally, try to familiarize yourself with the Lua code of Premake4, by havi
 
 **Goal:** you found a small non-local Premake4 function whose behavior you'd like to alter.
 
-**Solution:** the straightforward method here is to re-assign that non-local function to your own. For all the behavior you want to retain, you can then call the original function - if you made sure to save that in a local variable prior to re-assigning the Premake4 function -
+**Solution:** the straightforward method here is to re-assign that non-local function to your own. For all the behavior you want to retain, you can then call the original function - if you made sure to save that in a local variable prior to re-assigning the Premake4 function - and alter the return value as needed.
+
+### Example: naming solutions and projects
+
+**Goal:** You would like to name your projects `<prjname>.vs8.vcproj` (`vs8` == VS 2005) and solutions `<slnname>.vs8.sln` instead of risking to overwrite the existing projects and solutions when generating those for `vs2008` subsequently. I.e. sometimes it's good to have the version of Visual Studio as part of the generated file names.
+
+**Solution:** We hook the `premake.project.getbasename()` function and use a Lua `table` to map action names to the name of the suffix to use.
+
+```lua
+local orig_getbasename = premake.project.getbasename
+premake.project.getbasename = function(prjname, pattern)
+    -- The below is used to insert the .vs(8|9|10|11|12|14|15) into the file names for projects and solutions
+    if _ACTION then
+        name_map = {vs2002 = "vs7", vs2003 = "vs7_1", vs2005 = "vs8", vs2008 = "vs9", vs2010 = "vs10", vs2012 = "vs11", vs2013 = "vs12", vs2015 = "vs14", vs2017 = "vs15"}
+        if name_map[_ACTION] then
+            pattern = pattern:gsub("%%%%", "%%%%." .. name_map[_ACTION])
+        else
+            pattern = pattern:gsub("%%%%", "%%%%." .. _ACTION)
+        end
+    end
+    return orig_getbasename(prjname, pattern)
+end
+```
+
+NB: If you wanted to use the action name straight, you would make use of `_ACTION` instead of `name_map[_ACTION]` above.
 
 ## Generic approach: replace arbitrary output to Premake4-generated files
 
 **Goal:** After scouring the source for some function you can hook, you find that all the sensible choices have been declared a `local function` by Jason, the Premake4 author. However, up the call path (i.e. when finding the caller of your `local function` and the caller of that and so on) you find some non-local function. What can you possibly do?
 
-**Solution:** Since the non-local function doesn't return a value you could alter and the above method of hooking only works for those cases, you'd have to copy large parts of the Premake4 implementation from those `.lua` files and reimplement the whole thing. Not optimal, if you prefer to keep it [DRY](https://en.wikipedia.org/wiki/Don't_repeat_yourself). Thankfully Jason seems to have foreseen this limitation and introduced the `io.capture()` and `io.endcapture()` functions of which the oft used `_p()` function (aka `io.printf()`) is aware of. Eventually, when you follow the call path of said `local function` you will find a non-local one that you can hook. However, if you just wanted to change a tiny bit of output from one particular callee, the standard
+**Solution:** Since the non-local function doesn't return a value you could alter and the above method of hooking only works for those cases, you'd have to copy large parts of the Premake4 implementation from those `.lua` files and reimplement the whole thing. Not optimal, if you prefer to keep it [DRY](https://en.wikipedia.org/wiki/Don't_repeat_yourself). Thankfully Jason seems to have foreseen this limitation and introduced the `io.capture()` and `io.endcapture()` functions of which the oft used `_p()` function (aka `io.printf()`) is aware of. Eventually, when you follow the call path of said `local function` you will find a non-local one that you can hook. However, if you just wanted to change a tiny bit of output from one particular callee, the standard approach would be to capture the output, alter it and then output it just as the original (now hooked) function would.
 
 This allows you to do the following.
 
