@@ -1,0 +1,139 @@
+# Fixing (patching) existing Premake4 behavior
+
+Sometimes, actually most of the time, when you have a `premake4` binary, you won't be interested in re-building it every time you come up with a cool new feature. Alternatively Premake4 may be misbehaving and you simply *need* to fix its behavior.
+
+Fortunately, since Premake4 uses Lua, and functions are first class language elements in Lua, the task of patching Premake4 behavior isn't quite as daunting as it may seem.
+
+## Prerequisites
+
+If you want to understand this article, you need to make sure to have read and have a firm grasp on [[A Bit Of Meta|A-Bit-Of-Meta]]. If you don't, go there and read up on it. Additionally you should have a firm grasp on Lua as a programming language if you want to make use of these tips and tricks here.
+
+Additionally, try to familiarize yourself with the Lua code of Premake4, by having a look at the `src` folder. If you also want to dive into the Lua functions Premake4 defines at the C level, you also need to look into `src/host`, otherwise this subfolder can be ignored.
+
+## Generic approach: hook Premake4 functions
+
+**Goal:** you found a small non-local Premake4 function whose behavior you'd like to alter.
+
+**Solution:** the straightforward method here is to re-assign that non-local function to your own. For all the behavior you want to retain, you can then call the original function - if you made sure to save that in a local variable prior to re-assigning the Premake4 function -
+
+## Generic approach: replace arbitrary output to Premake4-generated files
+
+**Goal:** After scouring the source for some function you can hook, you find that all the sensible choices have been declared a `local function` by Jason, the Premake4 author. However, up the call path (i.e. when finding the caller of your `local function` and the caller of that and so on) you find some non-local function. What can you possibly do?
+
+**Solution:** Since the non-local function doesn't return a value you could alter and the above method of hooking only works for those cases, you'd have to copy large parts of the Premake4 implementation from those `.lua` files and reimplement the whole thing. Not optimal, if you prefer to keep it [DRY](https://en.wikipedia.org/wiki/Don't_repeat_yourself). Thankfully Jason seems to have foreseen this limitation and introduced the `io.capture()` and `io.endcapture()` functions of which the oft used `_p()` function (aka `io.printf()`) is aware of. Eventually, when you follow the call path of said `local function` you will find a non-local one that you can hook. However, if you just wanted to change a tiny bit of output from one particular callee, the standard
+
+This allows you to do the following.
+
+1. Call `io.capture()` to *start* capturing output via `_p()`
+1. Call whatever vanilla Premake4 functions or generate your own output by means of `_p()` and `io.printf()` (in fact the same function)
+1. Call `io.endcapture()` and retrieve its return value to get the contents that were generated in the previous step
+1. Manipulate the captured contents
+1. Output the altered contents using `io.write()`
+
+Or in code:
+
+```lua
+io.capture() -- this sets io.captured = ''
+-- ... some output via _p() either by Premake4 function or your own code
+local captured = io.endcapture() -- returns captured output and resets io.captured to nil
+-- ... manipulate captured contents
+io.write(captured)
+```
+
+However, there is a caveat. If you, like I, hook a lot it may lead to nested calls to `io.capture()`. Unfortunately `io.capture()` sets the variable `io.captured` to an empty string `''` and `io.endcapture()` resets it to `nil`. So if you hooked functions `premake.foo()` and `premake.bar()` (not actual names!) and `foo()` called `bar()` or vice versa, but both your hooked implementations made use of `io.capture()` and `io.endcapture()`, you'd end up with  `io.captured` being `nil` in the outer function. Duh! So you break the capture of the outer function this way.
+
+Luckily there is a fix. You can store the contents of `io.captured` in a local variable prior to calling `io.capture()` and then decide after `io.endcapture()` whether to restore that original value and append the newly captured one or whether to output it via `io.write()`.
+
+```lua
+local old_captured = io.captured -- save io.captured state
+io.capture() -- this sets io.captured = ''
+-- ... some output via _p() either by Premake4 function or your own code
+local captured = io.endcapture()
+-- ... manipulate captured contents
+if old_captured ~= nil then
+    io.captured = old_captured .. captured -- restore outer captured state, if any
+else
+    io.write(captured)
+end
+```
+
+Not too hard, is it?
+
+### Putting the lesson to practical use
+
+**Problem description:** Premake4 has an issue with putting the appropriate entry point in for Visual Studio `ConsoleApp` projects which make use of `Unicode`.
+
+**Goal:** We should fix that by capturing the output at strategical points and alter it. The code needs to be implemented once for Visual Studio versions before 2010 and those newer.
+
+**Solution:** Patch functions `premake.vstudio.vc2010.link` and `premake.vstudio.vc200x.VCLinkerTool`) to fix the erroneous default behavior:
+
+```lua
+local orig_vc2010_link = premake.vstudio.vc2010.link
+premake.vstudio.vc2010.link = function(cfg)
+    if cfg.flags and cfg.flags.Unicode then
+        local old_captured = io.captured -- save io.captured state
+        io.capture() -- this sets io.captured = ''
+        orig_vc2010_link(cfg)
+        local captured = io.endcapture()
+        assert(captured ~= nil)
+        captured = captured:gsub("(<EntryPointSymbol>)(mainCRTStartup)", "%1w%2")
+        if old_captured ~= nil then
+            io.captured = old_captured .. captured -- restore outer captured state, if any
+        else
+            io.write(captured)
+        end
+    else
+        orig_vc2010_link(cfg)
+    end
+end
+
+local orig_vc200x_VCLinkerTool = premake.vstudio.vc200x.VCLinkerTool
+premake.vstudio.vc200x.VCLinkerTool = function(cfg)
+    if cfg.flags and cfg.flags.Unicode then
+        local old_captured = io.captured -- save io.captured state
+        io.capture() -- this sets io.captured = ''
+        orig_vc200x_VCLinkerTool(cfg)
+        local captured = io.endcapture()
+        assert(captured ~= nil)
+        captured = captured:gsub('(EntryPointSymbol=")(mainCRTStartup)', "%1w%2")
+        if old_captured ~= nil then
+            io.captured = old_captured .. captured -- restore outer captured state, if any
+        else
+            io.write(captured)
+        end
+    else
+        orig_vc200x_VCLinkerTool(cfg)
+    end
+end
+```
+
+This illustrates quite nicely how to use the above learned lesson and put it to practical use. In this case to fix erroneous Premake4 behavior.
+
+By the way, on the line:
+
+```lua
+captured = captured:gsub('(EntryPointSymbol=")(mainCRTStartup)', "%1w%2")
+```
+
+we're using the `gsub()` method of the `captured` variable. That method is documented [here](http://lua-users.org/wiki/StringLibraryTutorial). To learn about the patterns used (essentially Lua's very own regular expression flavor), you should check out the [patterns tutorial](http://lua-users.org/wiki/PatternsTutorial).
+
+NB: as an alternative one could simply remove the `EntryPointSymbol` attribute (VS 200x) or element (VS 201x) instead of replacing its value. The effect is much the same since Visual Studio knows which default entry point name to use depending on the project type.
+
+## Rename `Makefile` to `GNUmakefile`
+
+**Goal:** you want to use the name `GNUmakefile` for generated make files, because `Makefile` is picked up by all kinds of make tool flavors, but `GNUmakefile` only by GNU make.
+
+**Solution:** scouring the Lua source of Premake4 for `Makefile` (the default name generated by Premake4 for `gmake`), we find the function `_MAKE.getmakefilename` in `src/actions/make/_make.lua` which we can override. In order to override it, we create a scope (`do ... end`) inside of which we assign only to local variables. We store the original function inside a local variable and re-assign the global function. Our own function makes use of the original one and only replaces the return value whenever the return value is `"Makefile"`.
+
+```lua
+do
+    local orig_getmakefilename = _MAKE.getmakefilename
+    _MAKE.getmakefilename = function(this, searchprjs)
+      local x = orig_getmakefilename(this, searchprjs)
+      if x == "Makefile" then
+        return "GNUmakefile"
+      end
+      return x
+    end
+end
+```
