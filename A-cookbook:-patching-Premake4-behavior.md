@@ -66,7 +66,7 @@ local captured = io.endcapture() -- returns captured output and resets io.captur
 io.write(captured)
 ```
 
-However, there is a caveat. If you, like I, hook a lot it may lead to nested calls to `io.capture()`. Unfortunately `io.capture()` sets the variable `io.captured` to an empty string `''` and `io.endcapture()` resets it to `nil`. So if you hooked functions `premake.foo()` and `premake.bar()` (not actual names!) and `foo()` called `bar()` or vice versa, but both your hooked implementations made use of `io.capture()` and `io.endcapture()`, you'd end up with  `io.captured` being `nil` in the outer function. Duh! So you break the capture of the outer function this way.
+**However, there is a caveat.** If you, like I, hook a lot it may lead to nested calls to `io.capture()`. Unfortunately `io.capture()` sets the global variable `io.captured` to an empty string `''` and `io.endcapture()` resets it to `nil`. So if you hooked functions `premake.foo()` and `premake.bar()` (not actual names!) and `foo()` called `bar()` or vice versa, but both your hooked implementations made use of `io.capture()` and `io.endcapture()`, you'd end up with  `io.captured` being `nil` in the outer function. Duh! So you break the capture of the outer function this way.
 
 Luckily there is a fix. You can store the contents of `io.captured` in a local variable prior to calling `io.capture()` and then decide after `io.endcapture()` whether to restore that original value and append the newly captured one or whether to output it via `io.write()`.
 
@@ -233,3 +233,47 @@ do
     end
 end
 ```
+
+## Ability to use old-style (i.e. embedded) debug information for static libraries
+
+**Goal:** Premake4 does not allow you to use `OldStyle` for the debug information. However, this type of debug information is incredibly useful for static libraries, as the debug information gets embedded into the object files which are stored in the static library. So our goal is to override the existing setting for the debug information format and set it to `OldStyle` for `StaticLib` projects, provided the `Symbols` flag is set.
+
+**Solution:** we override `premake.vs2010_vcxproj` and `premake.vstudio.vc200x.Symbols` to make it work for VS201x and VS200x respectively. Observe:
+
+```lua
+do
+    -- Premake4 doesn't allow to set old-style debug information, which is
+    -- useful for our static libraries, so let's patch that (VS201x)
+    local orig_premake_vs2010_vcxproj = premake.vs2010_vcxproj
+    premake.vs2010_vcxproj = function(prj)
+        if (prj.kind == "StaticLib") and prj.flags and prj.flags.Symbols then
+            local old_captured = io.captured -- save io.captured state
+            io.capture() -- this sets io.captured = ''
+            orig_premake_vs2010_vcxproj(prj)
+            local captured = io.endcapture()
+            assert(captured ~= nil)
+            -- Old style: OldStyle, PDB: ProgramDatabase, PDB + Edit & Continue: EditAndContinue
+            captured = captured:gsub("(<DebugInformationFormat>)(%a+)(</DebugInformationFormat>)", "%1OldStyle%3")
+            if old_captured ~= nil then
+                io.captured = old_captured .. captured -- restore outer captured state, if any
+            else
+                io.write(captured)
+            end
+        else
+            orig_premake_vs2010_vcxproj(prj)
+        end
+    end
+    -- ... same functional patch for VS 200x
+    local orig_vc200x_Symbols = premake.vstudio.vc200x.Symbols
+    premake.vstudio.vc200x.Symbols = function(cfg)
+        -- Old style: 1, PDB: 3, PDB + Edit & Continue: 4
+        local retval = orig_vc200x_Symbols(cfg)
+        if (retval ~= 0) and (cfg.kind == "StaticLib") and cfg.flags and cfg.flags.Symbols then
+            return 1
+        end
+        return retval
+    end
+end
+```
+
+As you can see this also makes use of the trick explained above regarding capturing, while retaining any possible outer captures.
