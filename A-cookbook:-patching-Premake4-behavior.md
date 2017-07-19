@@ -277,3 +277,32 @@ end
 ```
 
 As you can see this also makes use of the trick explained above regarding capturing, while retaining any possible outer captures.
+
+## Fix issue #9 (error C1052 due to name clash of compiler and linker PDB)
+
+**Problem:** When compiling a project again after changing a source file, without doing a full rebuild, the compiler tells us about [error C1052](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-errors-1/fatal-error-c1052). The cause for this is that Premake4 names the compiler's PDB file by the name the linker's PDB file defaults to. This effectively causes the linker to overwrite the PDB of the compiler and upon the next compilation the compiler chokes, because the linker's PDB file is incomatible.
+
+**Solution:** We can easily fix the problem by patching `premake.vs2010_vcxproj`. We capture the output of the original function (making sure to save and restore possible nested captures) and then remove the `<ProgramDataBaseFileName />` element from the output, effectively forcing it to use the default name again.
+
+```lua
+do
+    -- Premake4 sets the PDB file name for the compiler's PDB to the default
+    -- value used by the linker's PDB. This causes error C1052 on VS2017. Fix it.
+    local orig_premake_vs2010_vcxproj = premake.vs2010_vcxproj
+    premake.vs2010_vcxproj = function(prj)
+        local old_captured = io.captured -- save io.captured state
+        io.capture() -- this sets io.captured = ''
+        orig_premake_vs2010_vcxproj(prj)
+        local captured = io.endcapture()
+        assert(captured ~= nil)
+        captured = captured:gsub("%s+<ProgramDataBaseFileName>[^<]+</ProgramDataBaseFileName>", "")
+        if old_captured ~= nil then
+            io.captured = old_captured .. captured -- restore outer captured state, if any
+        else
+            io.write(captured)
+        end
+    end
+end
+```
+
+**Note:** this only fixes the behavior for VS201x versions, but I never encountered the issue on earlier versions of VS, so I'll - until proven otherwise - assume that this is a non-issue on pre-VS2010 versions.
