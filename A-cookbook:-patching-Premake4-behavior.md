@@ -302,7 +302,28 @@ do
             io.write(captured)
         end
     end
+    -- ... same as above but for VS200x this time
+    local function wrap_remove_pdb_attribute(origfunc)
+        local fct = function(cfg)
+            print("called for " .. tostring(origfunc))
+            local old_captured = io.captured -- save io.captured state
+            io.capture() -- this sets io.captured = ''
+            origfunc(cfg)
+            local captured = io.endcapture()
+            assert(captured ~= nil)
+            captured = captured:gsub('%s+ProgramDataBaseFileName=\"[^"]+\"', "")
+            if old_captured ~= nil then
+                io.captured = old_captured .. captured -- restore outer captured state, if any
+            else
+                io.write(captured)
+            end
+        end
+        return fct
+    end
+   -- wrap the two relevant functions to filter out the ProgramDataBaseFileName attribute
+    premake.vstudio.vc200x.VCLinkerTool = wrap_remove_pdb_attribute(premake.vstudio.vc200x.VCLinkerTool)
+    premake.vstudio.vc200x.toolmap.VCLinkerTool = premake.vstudio.vc200x.VCLinkerTool -- this is important as well
+    premake.vstudio.vc200x.VCCLCompilerTool = wrap_remove_pdb_attribute(premake.vstudio.vc200x.VCCLCompilerTool)
+    premake.vstudio.vc200x.toolmap.VCCLCompilerTool = premake.vstudio.vc200x.VCCLCompilerTool -- this is important as well
 end
 ```
-
-**Note:** this only fixes the behavior for VS201x versions, but I never encountered the issue on earlier versions of VS, so I'll - until proven otherwise - assume that this is a non-issue on pre-VS2010 versions.
