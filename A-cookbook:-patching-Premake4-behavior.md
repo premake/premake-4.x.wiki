@@ -305,7 +305,6 @@ do
     -- ... same as above but for VS200x this time
     local function wrap_remove_pdb_attribute(origfunc)
         local fct = function(cfg)
-            print("called for " .. tostring(origfunc))
             local old_captured = io.captured -- save io.captured state
             io.capture() -- this sets io.captured = ''
             origfunc(cfg)
