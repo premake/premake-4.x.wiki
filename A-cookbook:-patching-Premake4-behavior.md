@@ -405,6 +405,7 @@ do
             end
         end
         -- do something else here, if needed
+        orig_premake_vs2010_vcxproj(prj)
         _G._p = orig_p
     end
 end
