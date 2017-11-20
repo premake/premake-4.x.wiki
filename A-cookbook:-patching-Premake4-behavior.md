@@ -326,3 +326,108 @@ do
     premake.vstudio.vc200x.toolmap.VCCLCompilerTool = premake.vstudio.vc200x.VCCLCompilerTool -- this is important as well
 end
 ```
+
+## Another generic approach to cheat in case of `local` functions and variables
+
+There are plenty of places where Premake4 by default uses `local` functions and variables. This makes our life harder when patching its behavior. While it's easy to patch any function which has a global name of some kind, patching local functions is somewhat cumbersome.
+
+The problem I ran into was issue #10. Go read it, I'll wait.
+
+Now, the problem I ran into here was that the `local function resource_compile(cfg)` in `vs2010_vcxproj.lua` was local and all of its callees were as well. However, I _knew_ that it was using a single global function _twice_: `_p()` (an alias for `io.printf()` in Premake4).
+
+Now, that means we could be patching `_p()` _globally and look for the start trigger (`'<ResourceCompile>'`) and the end trigger (`'</ResourceCompile>'`) to alter default behavior. Alas, by overriding `_p()` globally we're putting quite a brake on the overall performance of Premake4. And using the `io.capture()` method described elsewhere on this page will incur a similar performance overhead.
+
+So it'd be nice if we could patch this function only locally. This way we don't receive the performance penalty while retaining all the flexibility.
+
+However, in order to do _anything_ half-way locally we need to find a global function which we can use as inroad into the `resource_compile()` function. So looking for callers of `resource_compile()` we find `local function item_definitions(prj)` ... unfortunately also local. Fortunately looking for the caller of this caller already yields a global function. We're in luck: `function premake.vs2010_vcxproj(prj)`.
+
+So we're going to
+
+- override `premake.vs2010_vcxproj()` to hook into `_p()` within the scope of it
+- in our patched `_p()` we'll look out for the start trigger (`'<ResourceCompile>'`) and the end trigger (`'</ResourceCompile>'`)
+- we need to either call the `local` functions `preprocessor()` and `resinclude_dirs()` or simply take their implementation into our patch
+
+On to glory!
+
+```lua
+do
+    local orig_premake_vs2010_vcxproj = premake.vs2010_vcxproj
+    premake.vs2010_vcxproj = function(prj)
+        -- save original _p function under this new name
+        local orig_p = _G._p
+        -- provide an upvalue used by our replacement _p below
+        local besilent = false
+        -- we patch the global _p function here
+        _G._p = function(indent, msg, ...)
+            -- look for indent values of 2, this should already lower performance impact
+            if indent == 2 and msg ~= nil then
+                -- ... with msg value of <ResourceCompile>
+                if msg == "<ResourceCompile>" then
+                    local cfg = getLocal(3, "e") -- with LuaSrcDiet the cfg variable is named e
+                    if cfg == nil then
+                        cfg = getLocal(3, "cfg") -- without LuaSrcDiet it'd be cfg of course
+                    end
+                    assert(type(cfg) == "table" and cfg["resdefines"] ~= nil)
+                    -- spit the original line out (i.e. <ResourceCompile>)
+                    orig_p(indent, msg, ...)
+                    -- bump indentation
+                    local indent = indent + 1
+                    -- this is our inlined preprocessor() function from vs2010_vcxproj.lua
+                    -- the key difference is that _we_ actually make use of resdefines here
+                    if #cfg.defines > 0 or #cfg.resdefines then
+                        local defines = table.join(cfg.defines, cfg.resdefines)
+                        orig_p(indent,'<PreprocessorDefinitions>%s;%%(PreprocessorDefinitions)</PreprocessorDefinitions>'
+                            ,premake.esc(table.concat(premake.esc(defines), ";")))
+                    else
+                        -- note how we're using orig_p in all cases where normally _p would be used
+                        orig_p(indent,'<PreprocessorDefinitions></PreprocessorDefinitions>')
+                    end
+                    -- this is our inlined resinclude_dirs() function from vs2010_vcxproj.lua
+                    if #cfg.includedirs > 0 or #cfg.resincludedirs > 0 then
+                        local dirs = table.join(cfg.includedirs, cfg.resincludedirs)
+                        orig_p(indent,'<AdditionalIncludeDirectories>%s;%%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>'
+                                ,premake.esc(path.translate(table.concat(dirs, ";"), '\\')))
+                    end
+                    -- the following line is important, it tells this whole function
+                    -- to swallow any and all input it receives, until we decide
+                    -- otherwise
+                    besilent = true
+                end
+                -- ... or msg value of <ResourceCompile>
+                if msg == "</ResourceCompile>" then
+                    -- don't swallow input anymore ...
+                    besilent = false
+                    -- fall through
+                end
+            end
+            if not besilent then -- should we be silent?
+                orig_p(indent, msg, ...)
+            end
+        end
+        -- do something else here, if needed
+        _G._p = orig_p
+    end
+end
+```
+
+While this is quite a mouthful, I added inline comments to explain what's going on. However, if you're interested in the 30,000 ft view, consider this original implementation of `resource_compile()`:
+
+```lua
+do
+    local function resource_compile(cfg)
+        _p(2,'<ResourceCompile>')
+            preprocessor(3,cfg)
+            resinclude_dirs(3,cfg)
+        _p(2,'</ResourceCompile>')
+    end
+end
+```
+
+What we're doing with the above patch is this:
+
+- we sense the call of `_p(2,'<ResourceCompile>')` and output this line
+- we then execute the
+  * inlined `preprocessor()` and
+  * inlined `resinclude_dirs` functions
+- at this point we silence `_p()`; since all output should go via our own patched function, that's possible
+- and last but not least when we sense the call of `_p(2,'</ResourceCompile>')` we return the value of our `besilent` local variable to `false`, causing any output to pass ... until we see `<ResourceCompile>` and start the above logic again
