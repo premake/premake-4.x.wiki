@@ -351,6 +351,18 @@ On to glory!
 
 ```lua
 do
+    -- Borrowed from setLocal() at https://stackoverflow.com/a/22752379
+    local function getLocal(stkidx, name)
+        local index = 1
+        while true do
+            local var_name, var_value = debug.getlocal(stkidx, index)
+            if not var_name then break end
+            if var_name == name then 
+                return var_value
+            end
+            index = index + 1
+        end
+    end
     local orig_premake_vs2010_vcxproj = premake.vs2010_vcxproj
     premake.vs2010_vcxproj = function(prj)
         -- save original _p function under this new name
