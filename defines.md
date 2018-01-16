@@ -6,8 +6,7 @@
 
 The **defines** function adds preprocessor or compiler symbols to a project.
 
-```
-#!lua
+```lua
 defines { "symbols" }
 ```
 
@@ -25,14 +24,12 @@ Solutions, projects, and configurations.
 
 Define two new symbols in the current project.
 
-```
-#!lua
+```lua
 defines { "DEBUG", "TRACE" }
 ```
 
 Symbols may also assign values.
 
-```
-#!lua
+```lua
 defines { "CALLSPEC=__dllexport" }
 ```
