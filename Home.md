@@ -12,7 +12,7 @@ This user guide reflects the current state of the software fairly closely, but m
  * [What Is Premake](What_Is_Premake)
  * [Building Premake](Building_Premake)
  * [Premake Quick Start](Premake_Quick_Start)
- * [Scripting With Premake](Scripting_With_Premake)
+ * [Scripting With Premake](Scripting-With-Premake)
  * [Help!](Help)
  * [FAQs](FAQs)
  * [Scripting Reference](Scripting_Reference)
