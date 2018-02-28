@@ -6,7 +6,7 @@
 
 In this section, I'll show you how to create project scripts for Premake.
 
- * [A Sample Script](A_Sample_Script)
+ * [A Sample Script](A-Sample-Script)
  * [A Bit of Meta](A_Bit_Of_Meta)
  * [Solutions and Projects](Solutions_And_Projects)
  * [Adding Files](Adding_Files)
