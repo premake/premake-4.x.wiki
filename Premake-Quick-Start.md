@@ -8,7 +8,7 @@
 
 ## Getting Premake ##
 
-If you don't have Premake already, you can [download](http://premake.github.io/download.html) it now.
+If you don't have Premake already, you can it now. Currently, this repository does not host any downloads. There is a an [open issue](https://github.com/premake/premake-4.x/issues/18). In the meantime, Premake can be obtained from the old [SourceForge page](https://sourceforge.net/projects/premake/files/Premake/), the [Internet Archive](https://web.archive.org/web/20200421131241/https://premake.github.io/download.html), or from a [a WinDirStat fork](https://github.com/windirstat/premake-4.x-stable/releases).
 
 Premake is a small (around 200K) command line executable, delivered as a single file. Just unpack the download and place the executable on your system search path or anywhere else convenient.
 
