@@ -10,7 +10,7 @@ If you downloaded a prebuilt binary package you can skip this page, which discus
 
 If you downloaded one of the [official source code release packages](http://sourceforge.net/projects/premake/files/), the project files have already been generated for you, and may be found in the **build/** directory. Skip ahead to the next section to learn about the important differences between the build configurations.
 
-Premake's [Git repository](https://github.com/premake/premake-4.x) does not contain any project files. Instead, use an [existing copy of Premake](http://premake.github.io/premake-core/download.html) to generate the files for your particular toolset and environment.
+Premake's [Git repository](https://github.com/premake/premake-4.x) does not contain any project files. Instead, use an existing copy of Premake to generate the files for your particular toolset and environment. The [wiki homepage](https://github.com/premake/premake-4.x/wiki) and [this GitHub issue](https://github.com/premake/premake-4.x/issues/18) have more info about where to download a copy.
 
 Once you have a working Premake installed, embed the scripts by opening a console or terminal to the source code directory and running the command
 
